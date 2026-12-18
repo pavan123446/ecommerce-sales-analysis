@@ -1,0 +1,2741 @@
+customer_id,frequency,monetary,recency_days,segment
+C0003,1,671.5,74,New customers
+C0004,5,33800.0,13,Champions
+C0006,1,1640.5,68,New customers
+C0009,1,11771.0,90,New customers
+C0010,5,48135.0,55,Champions
+C0011,1,4904.5,411,One-time (lapsed)
+C0015,3,1625.5,63,Champions
+C0017,1,5832.0,185,One-time (lapsed)
+C0019,2,4862.0,10,Potential loyalists
+C0022,1,16530.0,149,One-time (lapsed)
+C0023,2,14134.0,697,At risk
+C0024,2,4812.0,657,At risk
+C0026,1,21321.5,141,One-time (lapsed)
+C0029,13,71266.0,265,Loyal (quiet lately)
+C0031,4,18105.0,47,Champions
+C0032,2,5579.0,62,Potential loyalists
+C0038,3,8326.0,237,Loyal (quiet lately)
+C0039,1,2147.0,347,One-time (lapsed)
+C0040,1,3568.0,131,One-time (lapsed)
+C0041,1,405.0,178,One-time (lapsed)
+C0043,8,40494.5,7,Champions
+C0044,1,1833.5,81,New customers
+C0045,3,5292.0,291,Loyal (quiet lately)
+C0050,10,30292.0,82,Champions
+C0051,21,118109.5,54,Champions
+C0053,5,44150.5,306,Loyal (quiet lately)
+C0057,4,19822.0,262,Loyal (quiet lately)
+C0059,1,3859.0,261,One-time (lapsed)
+C0062,6,61882.5,189,Loyal (quiet lately)
+C0073,1,2260.0,218,One-time (lapsed)
+C0078,5,15663.5,53,Champions
+C0081,1,456.0,635,One-time (lapsed)
+C0082,1,29496.0,15,New customers
+C0084,1,14098.0,573,One-time (lapsed)
+C0089,1,15846.0,215,One-time (lapsed)
+C0090,5,65139.5,66,Champions
+C0091,2,935.0,559,At risk
+C0095,1,4710.0,663,One-time (lapsed)
+C0102,2,16820.5,31,Potential loyalists
+C0105,10,68966.0,167,Loyal (quiet lately)
+C0107,2,13836.0,2,Potential loyalists
+C0110,2,18608.5,62,Potential loyalists
+C0115,1,10858.5,232,One-time (lapsed)
+C0117,1,11632.0,297,One-time (lapsed)
+C0118,1,480.0,13,New customers
+C0120,1,1270.0,304,One-time (lapsed)
+C0121,3,3626.5,319,Loyal (quiet lately)
+C0124,5,23534.0,25,Champions
+C0126,1,2622.0,381,One-time (lapsed)
+C0132,8,25103.0,34,Champions
+C0135,6,46556.0,18,Champions
+C0136,2,11020.5,371,At risk
+C0138,1,4807.0,61,New customers
+C0143,1,3193.5,719,One-time (lapsed)
+C0144,2,28912.0,195,At risk
+C0145,2,9791.5,33,Potential loyalists
+C0146,2,3202.0,165,Potential loyalists
+C0147,3,49494.0,19,Champions
+C0149,7,34813.0,23,Champions
+C0152,2,1146.0,12,Potential loyalists
+C0156,3,12108.0,109,Loyal (quiet lately)
+C0157,1,5193.0,396,One-time (lapsed)
+C0159,1,230.0,445,One-time (lapsed)
+C0162,5,41656.5,23,Champions
+C0164,1,1206.0,264,One-time (lapsed)
+C0170,4,21829.0,136,Loyal (quiet lately)
+C0172,30,159741.0,25,Champions
+C0173,1,3760.0,61,New customers
+C0176,2,3824.5,39,Potential loyalists
+C0177,4,16155.0,2,Champions
+C0180,1,9344.0,426,One-time (lapsed)
+C0186,3,19348.5,123,Loyal (quiet lately)
+C0187,1,5470.0,55,New customers
+C0192,1,3113.0,381,One-time (lapsed)
+C0198,1,1143.0,596,One-time (lapsed)
+C0202,1,7707.0,418,One-time (lapsed)
+C0203,2,5934.0,30,Potential loyalists
+C0204,1,1930.0,503,One-time (lapsed)
+C0207,8,18503.5,126,Loyal (quiet lately)
+C0213,1,3048.0,47,New customers
+C0216,4,11614.0,207,Loyal (quiet lately)
+C0217,1,25440.0,74,New customers
+C0220,1,3460.0,38,New customers
+C0223,1,504.0,20,New customers
+C0224,1,480.0,607,One-time (lapsed)
+C0226,8,28659.0,8,Champions
+C0227,7,35200.5,148,Loyal (quiet lately)
+C0228,16,112280.0,109,Loyal (quiet lately)
+C0229,13,48821.0,63,Champions
+C0232,3,6271.5,7,Champions
+C0233,1,1089.0,583,One-time (lapsed)
+C0234,6,33539.0,155,Loyal (quiet lately)
+C0236,1,459.0,72,New customers
+C0238,4,10019.0,88,Champions
+C0239,1,5193.0,186,One-time (lapsed)
+C0240,7,72460.0,73,Champions
+C0241,3,4380.0,67,Champions
+C0244,16,65958.0,51,Champions
+C0246,1,2280.0,307,One-time (lapsed)
+C0249,5,18214.0,25,Champions
+C0250,4,18661.0,31,Champions
+C0251,1,3930.0,179,One-time (lapsed)
+C0252,3,4818.0,12,Champions
+C0254,4,17193.5,14,Champions
+C0256,7,36129.5,2,Champions
+C0257,1,752.0,69,New customers
+C0258,1,4091.0,22,New customers
+C0260,1,2226.0,188,One-time (lapsed)
+C0261,1,5068.5,127,One-time (lapsed)
+C0262,1,7820.0,311,One-time (lapsed)
+C0269,2,12103.0,101,Potential loyalists
+C0270,1,6321.0,198,One-time (lapsed)
+C0271,1,427.5,494,One-time (lapsed)
+C0273,2,10968.0,108,Potential loyalists
+C0274,4,12711.0,50,Champions
+C0278,6,26653.5,14,Champions
+C0279,5,12515.0,128,Loyal (quiet lately)
+C0280,2,22158.0,125,Potential loyalists
+C0281,1,8032.0,59,New customers
+C0284,1,1194.0,163,One-time (lapsed)
+C0286,9,32610.5,72,Champions
+C0287,5,19229.0,62,Champions
+C0289,1,1008.0,87,New customers
+C0292,1,2938.0,721,One-time (lapsed)
+C0294,1,2260.0,644,One-time (lapsed)
+C0296,3,2767.5,154,Loyal (quiet lately)
+C0299,2,10648.0,506,At risk
+C0303,1,6927.0,81,New customers
+C0307,3,10574.0,250,Loyal (quiet lately)
+C0309,5,17752.0,63,Champions
+C0313,1,3320.0,595,One-time (lapsed)
+C0315,1,4636.0,223,One-time (lapsed)
+C0320,6,14924.5,10,Champions
+C0322,2,6314.5,275,At risk
+C0325,1,14948.0,301,One-time (lapsed)
+C0331,1,8608.5,208,One-time (lapsed)
+C0334,2,17253.0,83,Potential loyalists
+C0337,7,32979.5,26,Champions
+C0339,3,14241.0,58,Champions
+C0341,2,1523.5,74,Potential loyalists
+C0342,4,9737.5,8,Champions
+C0343,1,7200.0,657,One-time (lapsed)
+C0344,2,2633.0,465,At risk
+C0345,1,432.0,45,New customers
+C0347,1,8740.0,125,One-time (lapsed)
+C0348,3,5048.0,189,Loyal (quiet lately)
+C0349,3,23617.0,136,Loyal (quiet lately)
+C0350,2,1672.0,18,Potential loyalists
+C0351,1,14713.5,199,One-time (lapsed)
+C0357,5,11352.0,83,Champions
+C0358,3,13424.0,7,Champions
+C0359,1,1976.0,699,One-time (lapsed)
+C0361,12,63251.5,42,Champions
+C0362,2,7952.0,29,Potential loyalists
+C0365,2,2460.0,187,At risk
+C0367,5,13843.5,48,Champions
+C0369,1,1729.0,315,One-time (lapsed)
+C0371,1,963.5,415,One-time (lapsed)
+C0372,1,2996.0,75,New customers
+C0373,6,18782.0,156,Loyal (quiet lately)
+C0374,3,23533.5,51,Champions
+C0375,1,1140.0,181,One-time (lapsed)
+C0378,3,23505.5,136,Loyal (quiet lately)
+C0380,1,1748.0,411,One-time (lapsed)
+C0382,1,1816.0,336,One-time (lapsed)
+C0383,1,530.0,136,One-time (lapsed)
+C0385,2,21024.0,14,Potential loyalists
+C0389,1,3078.0,488,One-time (lapsed)
+C0391,1,1748.0,142,One-time (lapsed)
+C0395,1,7212.0,70,New customers
+C0400,1,6707.0,328,One-time (lapsed)
+C0402,1,1861.0,630,One-time (lapsed)
+C0403,1,3733.5,652,One-time (lapsed)
+C0409,1,3460.0,602,One-time (lapsed)
+C0410,1,160.0,256,One-time (lapsed)
+C0414,1,3737.0,395,One-time (lapsed)
+C0415,1,6574.0,42,New customers
+C0419,4,24402.0,141,Loyal (quiet lately)
+C0422,2,2598.0,140,Potential loyalists
+C0425,1,10021.5,82,New customers
+C0427,4,17460.0,246,Loyal (quiet lately)
+C0430,4,11688.5,2,Champions
+C0435,1,864.0,454,One-time (lapsed)
+C0437,3,37747.0,178,Loyal (quiet lately)
+C0438,1,1810.0,125,One-time (lapsed)
+C0439,1,1552.0,75,New customers
+C0441,1,370.5,90,New customers
+C0442,1,4520.0,517,One-time (lapsed)
+C0443,1,1746.0,726,One-time (lapsed)
+C0444,3,10844.0,51,Champions
+C0448,4,22533.0,66,Champions
+C0449,3,15692.0,361,Loyal (quiet lately)
+C0450,3,41277.5,94,Loyal (quiet lately)
+C0451,5,35738.5,109,Loyal (quiet lately)
+C0453,5,38789.5,206,Loyal (quiet lately)
+C0454,2,11455.0,218,At risk
+C0456,2,1294.0,66,Potential loyalists
+C0457,1,1476.0,138,One-time (lapsed)
+C0460,1,3930.0,211,One-time (lapsed)
+C0465,1,486.0,235,One-time (lapsed)
+C0468,1,477.0,143,One-time (lapsed)
+C0470,1,16680.0,731,One-time (lapsed)
+C0474,1,2110.0,245,One-time (lapsed)
+C0475,1,1808.0,97,One-time (lapsed)
+C0476,1,17132.0,64,New customers
+C0480,3,19923.5,201,Loyal (quiet lately)
+C0481,3,1876.5,61,Champions
+C0483,1,9250.0,620,One-time (lapsed)
+C0484,2,4168.5,223,At risk
+C0486,1,5193.0,402,One-time (lapsed)
+C0491,1,2156.5,320,One-time (lapsed)
+C0493,6,18620.5,46,Champions
+C0495,3,11774.0,383,Loyal (quiet lately)
+C0499,3,11423.0,428,Loyal (quiet lately)
+C0501,1,6707.0,480,One-time (lapsed)
+C0504,2,1639.5,425,At risk
+C0505,2,4317.0,287,At risk
+C0506,1,142.5,116,One-time (lapsed)
+C0507,1,712.5,175,One-time (lapsed)
+C0508,2,3436.0,6,Potential loyalists
+C0509,2,6918.0,71,Potential loyalists
+C0511,2,1009.5,13,Potential loyalists
+C0512,11,64210.0,17,Champions
+C0513,1,7880.0,472,One-time (lapsed)
+C0514,1,981.0,93,One-time (lapsed)
+C0515,2,11704.5,109,Potential loyalists
+C0517,3,7239.5,7,Champions
+C0520,3,15225.0,582,Loyal (quiet lately)
+C0522,2,6475.0,501,At risk
+C0526,1,17430.5,101,One-time (lapsed)
+C0527,2,24473.5,25,Potential loyalists
+C0529,1,969.0,11,New customers
+C0530,3,8254.5,12,Champions
+C0532,3,5679.0,5,Champions
+C0533,26,116386.5,3,Champions
+C0534,1,6920.0,143,One-time (lapsed)
+C0535,2,17406.0,285,At risk
+C0537,4,7754.5,48,Champions
+C0539,4,8992.0,288,Loyal (quiet lately)
+C0540,3,6915.0,147,Loyal (quiet lately)
+C0541,9,58145.5,52,Champions
+C0543,2,10089.0,76,Potential loyalists
+C0546,5,13566.5,298,Loyal (quiet lately)
+C0549,2,17443.0,68,Potential loyalists
+C0552,1,3104.0,473,One-time (lapsed)
+C0554,1,3789.5,412,One-time (lapsed)
+C0555,7,33530.0,22,Champions
+C0556,6,13589.0,108,Loyal (quiet lately)
+C0557,1,150.0,480,One-time (lapsed)
+C0558,3,18027.0,19,Champions
+C0560,2,5833.0,161,Potential loyalists
+C0563,1,13013.0,94,One-time (lapsed)
+C0564,1,3930.0,526,One-time (lapsed)
+C0565,1,6902.0,399,One-time (lapsed)
+C0566,2,4312.5,135,Potential loyalists
+C0568,7,38526.5,64,Champions
+C0570,1,1929.5,150,One-time (lapsed)
+C0572,3,3206.5,285,Loyal (quiet lately)
+C0574,1,7580.0,480,One-time (lapsed)
+C0579,3,17268.0,120,Loyal (quiet lately)
+C0580,1,11945.0,13,New customers
+C0582,1,684.0,531,One-time (lapsed)
+C0584,2,21451.5,60,Potential loyalists
+C0589,5,10385.5,157,Loyal (quiet lately)
+C0591,1,3537.0,162,One-time (lapsed)
+C0597,1,4234.5,194,One-time (lapsed)
+C0602,1,1110.0,467,One-time (lapsed)
+C0604,1,10686.0,97,One-time (lapsed)
+C0609,3,12280.0,80,Champions
+C0611,2,10693.5,153,Potential loyalists
+C0612,1,1840.0,204,One-time (lapsed)
+C0613,1,12697.0,154,One-time (lapsed)
+C0614,11,101623.0,7,Champions
+C0615,1,14400.0,512,One-time (lapsed)
+C0624,2,6680.0,12,Potential loyalists
+C0625,1,1270.0,120,One-time (lapsed)
+C0628,1,920.0,709,One-time (lapsed)
+C0630,1,3992.0,458,One-time (lapsed)
+C0632,1,190.0,624,One-time (lapsed)
+C0634,1,7060.0,256,One-time (lapsed)
+C0635,3,7207.5,90,Champions
+C0636,1,2356.0,375,One-time (lapsed)
+C0637,1,480.0,363,One-time (lapsed)
+C0638,1,1840.0,49,New customers
+C0640,2,26046.0,58,Potential loyalists
+C0642,1,2877.0,140,One-time (lapsed)
+C0645,2,9197.5,268,At risk
+C0648,14,32596.5,1,Champions
+C0652,1,3573.0,401,One-time (lapsed)
+C0653,1,3785.0,184,One-time (lapsed)
+C0654,5,46393.0,167,Loyal (quiet lately)
+C0659,1,2460.0,425,One-time (lapsed)
+C0660,1,560.0,143,One-time (lapsed)
+C0662,1,480.0,211,One-time (lapsed)
+C0663,2,7955.0,8,Potential loyalists
+C0664,2,3442.5,294,At risk
+C0665,10,88382.5,74,Champions
+C0666,21,156515.0,21,Champions
+C0670,1,4859.0,451,One-time (lapsed)
+C0672,7,17944.0,29,Champions
+C0673,6,42185.0,197,Loyal (quiet lately)
+C0674,1,663.0,37,New customers
+C0677,1,504.0,265,One-time (lapsed)
+C0685,11,57993.0,11,Champions
+C0686,4,6936.0,10,Champions
+C0687,1,255.0,561,One-time (lapsed)
+C0695,1,675.0,436,One-time (lapsed)
+C0696,1,999.0,500,One-time (lapsed)
+C0698,1,200.0,501,One-time (lapsed)
+C0699,1,9734.0,136,One-time (lapsed)
+C0705,2,7950.5,42,Potential loyalists
+C0706,2,5742.0,26,Potential loyalists
+C0709,1,648.0,339,One-time (lapsed)
+C0710,1,1149.5,16,New customers
+C0711,2,14246.5,337,At risk
+C0713,2,13817.0,1,Potential loyalists
+C0714,1,730.0,528,One-time (lapsed)
+C0717,3,9869.0,52,Champions
+C0718,1,3910.0,586,One-time (lapsed)
+C0720,2,7993.0,643,At risk
+C0724,1,3394.0,114,One-time (lapsed)
+C0726,3,29497.5,223,Loyal (quiet lately)
+C0728,1,2080.0,369,One-time (lapsed)
+C0729,2,6127.5,145,Potential loyalists
+C0730,2,7252.0,337,At risk
+C0731,9,62285.0,71,Champions
+C0733,7,14963.5,4,Champions
+C0734,1,384.0,453,One-time (lapsed)
+C0736,37,139759.0,31,Champions
+C0737,1,2071.0,311,One-time (lapsed)
+C0739,1,4910.0,250,One-time (lapsed)
+C0741,5,36193.0,52,Champions
+C0744,1,1021.5,335,One-time (lapsed)
+C0749,1,780.0,708,One-time (lapsed)
+C0751,1,9356.5,522,One-time (lapsed)
+C0754,7,24437.0,344,Loyal (quiet lately)
+C0755,2,8430.0,1,Potential loyalists
+C0756,1,3104.0,541,One-time (lapsed)
+C0758,3,9233.5,46,Champions
+C0760,3,6158.5,345,Loyal (quiet lately)
+C0774,1,2628.0,58,New customers
+C0777,2,5573.5,20,Potential loyalists
+C0782,1,180.5,69,New customers
+C0784,1,15846.0,381,One-time (lapsed)
+C0786,18,67268.5,14,Champions
+C0788,2,4176.0,519,At risk
+C0789,3,8404.5,189,Loyal (quiet lately)
+C0791,6,44115.0,46,Champions
+C0792,9,58158.0,56,Champions
+C0795,1,2025.0,371,One-time (lapsed)
+C0797,4,24216.0,1,Champions
+C0798,1,780.0,359,One-time (lapsed)
+C0801,4,36066.0,24,Champions
+C0803,1,1598.0,15,New customers
+C0804,3,3560.0,226,Loyal (quiet lately)
+C0805,3,6940.5,32,Champions
+C0807,1,270.0,126,One-time (lapsed)
+C0809,2,18344.0,423,At risk
+C0811,5,17010.5,130,Loyal (quiet lately)
+C0813,16,91583.5,60,Champions
+C0819,3,13182.5,18,Champions
+C0820,2,28005.0,252,At risk
+C0822,2,8195.0,146,Potential loyalists
+C0823,1,14318.5,498,One-time (lapsed)
+C0824,1,8740.0,377,One-time (lapsed)
+C0827,2,17439.5,165,Potential loyalists
+C0835,6,32885.5,70,Champions
+C0841,1,1833.5,174,One-time (lapsed)
+C0842,1,4195.0,60,New customers
+C0844,1,7200.0,146,One-time (lapsed)
+C0845,1,486.0,49,New customers
+C0849,1,2925.0,2,New customers
+C0850,1,331.5,30,New customers
+C0852,1,2260.0,341,One-time (lapsed)
+C0854,2,4995.5,149,Potential loyalists
+C0855,1,15846.0,442,One-time (lapsed)
+C0861,3,30620.0,78,Champions
+C0864,2,6267.0,32,Potential loyalists
+C0867,12,69329.0,24,Champions
+C0868,2,12731.0,91,Potential loyalists
+C0869,1,1547.0,166,One-time (lapsed)
+C0872,4,16376.5,32,Champions
+C0878,4,21357.5,383,Loyal (quiet lately)
+C0880,1,4233.0,684,One-time (lapsed)
+C0881,7,18802.5,173,Loyal (quiet lately)
+C0886,1,4753.5,438,One-time (lapsed)
+C0887,13,109084.0,52,Champions
+C0894,1,3295.0,85,New customers
+C0896,1,30738.0,91,One-time (lapsed)
+C0899,3,3596.5,3,Champions
+C0902,2,1682.5,11,Potential loyalists
+C0903,1,8968.0,235,One-time (lapsed)
+C0906,3,7656.5,474,Loyal (quiet lately)
+C0913,5,23440.5,15,Champions
+C0916,2,9980.0,58,Potential loyalists
+C0919,2,13710.0,400,At risk
+C0926,1,998.5,53,New customers
+C0927,2,3638.0,152,Potential loyalists
+C0929,1,920.0,240,One-time (lapsed)
+C0930,2,8793.0,72,Potential loyalists
+C0932,1,3225.5,248,One-time (lapsed)
+C0933,3,17761.5,422,Loyal (quiet lately)
+C0935,1,2874.0,21,New customers
+C0936,6,36385.0,21,Champions
+C0937,12,100143.0,41,Champions
+C0940,2,31354.0,208,At risk
+C0942,2,7400.0,35,Potential loyalists
+C0944,1,5770.0,153,One-time (lapsed)
+C0946,1,6354.0,504,One-time (lapsed)
+C0947,2,11165.5,76,Potential loyalists
+C0949,1,969.0,167,One-time (lapsed)
+C0952,5,23446.0,109,Loyal (quiet lately)
+C0954,2,5869.5,5,Potential loyalists
+C0957,1,3489.5,250,One-time (lapsed)
+C0961,5,32951.5,1,Champions
+C0963,3,9819.5,455,Loyal (quiet lately)
+C0968,1,9384.0,47,New customers
+C0969,1,5107.0,9,New customers
+C0970,24,124316.0,50,Champions
+C0975,1,2825.0,129,One-time (lapsed)
+C0976,1,6786.5,559,One-time (lapsed)
+C0977,1,1280.0,538,One-time (lapsed)
+C0978,1,480.0,396,One-time (lapsed)
+C0980,1,2270.0,625,One-time (lapsed)
+C0984,4,13475.0,372,Loyal (quiet lately)
+C0985,1,504.0,92,One-time (lapsed)
+C0991,1,8321.5,34,New customers
+C0995,1,477.0,79,New customers
+C1000,3,15431.0,12,Champions
+C1002,1,170.0,103,One-time (lapsed)
+C1005,3,7681.0,179,Loyal (quiet lately)
+C1007,3,32575.0,1,Champions
+C1010,1,1919.0,122,One-time (lapsed)
+C1011,2,1582.0,3,Potential loyalists
+C1014,2,21550.0,83,Potential loyalists
+C1015,1,2781.0,151,One-time (lapsed)
+C1018,2,34759.0,429,At risk
+C1020,3,12630.5,86,Champions
+C1021,5,19019.5,194,Loyal (quiet lately)
+C1026,3,10172.0,144,Loyal (quiet lately)
+C1030,1,8041.0,430,One-time (lapsed)
+C1033,4,31210.5,116,Loyal (quiet lately)
+C1034,1,5040.0,350,One-time (lapsed)
+C1039,3,9232.0,403,Loyal (quiet lately)
+C1040,1,1997.0,182,One-time (lapsed)
+C1041,1,3537.0,427,One-time (lapsed)
+C1045,1,11096.0,88,New customers
+C1047,6,38513.0,1,Champions
+C1050,1,432.0,108,One-time (lapsed)
+C1051,1,1083.0,434,One-time (lapsed)
+C1054,2,2866.0,7,Potential loyalists
+C1056,6,96204.5,116,Loyal (quiet lately)
+C1061,7,39431.0,36,Champions
+C1062,3,3641.0,220,Loyal (quiet lately)
+C1065,5,42924.0,480,Loyal (quiet lately)
+C1068,1,760.0,685,One-time (lapsed)
+C1069,2,16710.0,3,Potential loyalists
+C1071,3,30741.5,181,Loyal (quiet lately)
+C1072,1,2299.5,50,New customers
+C1073,1,10628.0,724,One-time (lapsed)
+C1074,1,4284.0,300,One-time (lapsed)
+C1079,1,28410.0,223,One-time (lapsed)
+C1080,2,7650.0,30,Potential loyalists
+C1081,1,1271.5,397,One-time (lapsed)
+C1083,1,4983.5,414,One-time (lapsed)
+C1085,5,14427.0,46,Champions
+C1086,24,98251.0,58,Champions
+C1088,14,87306.0,68,Champions
+C1089,3,19444.5,259,Loyal (quiet lately)
+C1090,2,1251.0,22,Potential loyalists
+C1104,5,25280.0,83,Champions
+C1106,1,1930.0,158,One-time (lapsed)
+C1109,2,12760.5,570,At risk
+C1111,1,1547.0,69,New customers
+C1112,1,3659.0,266,One-time (lapsed)
+C1115,1,3575.5,3,New customers
+C1116,8,74550.0,104,Loyal (quiet lately)
+C1117,1,3505.5,77,New customers
+C1118,2,14512.0,215,At risk
+C1120,1,1872.0,130,One-time (lapsed)
+C1121,2,10455.0,297,At risk
+C1122,5,28991.5,66,Champions
+C1123,2,4690.0,42,Potential loyalists
+C1124,4,12077.5,379,Loyal (quiet lately)
+C1126,3,36138.0,437,Loyal (quiet lately)
+C1127,7,36258.0,18,Champions
+C1135,2,19075.0,148,Potential loyalists
+C1138,2,3487.0,85,Potential loyalists
+C1142,2,7279.5,153,Potential loyalists
+C1143,3,23335.0,25,Champions
+C1146,1,6001.0,588,One-time (lapsed)
+C1150,1,1492.5,59,New customers
+C1152,1,5770.0,275,One-time (lapsed)
+C1153,1,1730.0,17,New customers
+C1155,1,9998.0,42,New customers
+C1159,4,13887.5,49,Champions
+C1163,1,8143.0,236,One-time (lapsed)
+C1165,1,10790.5,523,One-time (lapsed)
+C1171,2,4763.5,38,Potential loyalists
+C1173,3,8614.0,76,Champions
+C1177,16,87228.0,7,Champions
+C1178,2,1235.0,37,Potential loyalists
+C1180,16,36492.5,75,Champions
+C1185,2,2640.0,184,At risk
+C1188,2,4710.0,27,Potential loyalists
+C1191,10,60903.5,11,Champions
+C1192,3,13908.5,81,Champions
+C1198,1,981.0,369,One-time (lapsed)
+C1199,3,59331.0,103,Loyal (quiet lately)
+C1200,2,2220.0,100,Potential loyalists
+C1202,4,8533.0,164,Loyal (quiet lately)
+C1204,5,15318.5,207,Loyal (quiet lately)
+C1206,1,18296.0,323,One-time (lapsed)
+C1207,1,6354.0,60,New customers
+C1208,8,33587.5,75,Champions
+C1211,4,23043.0,139,Loyal (quiet lately)
+C1217,15,53528.0,100,Loyal (quiet lately)
+C1218,1,703.5,574,One-time (lapsed)
+C1219,1,2490.0,125,One-time (lapsed)
+C1220,3,12876.0,298,Loyal (quiet lately)
+C1225,1,7859.0,189,One-time (lapsed)
+C1229,2,22836.0,101,Potential loyalists
+C1230,1,663.0,67,New customers
+C1231,3,46201.5,68,Champions
+C1232,1,476.0,16,New customers
+C1233,1,12586.0,271,One-time (lapsed)
+C1235,2,34906.0,175,Potential loyalists
+C1237,1,4494.0,51,New customers
+C1238,9,42163.5,50,Champions
+C1243,2,23923.0,22,Potential loyalists
+C1244,2,774.5,166,Potential loyalists
+C1245,1,6406.0,173,One-time (lapsed)
+C1247,3,11392.5,27,Champions
+C1248,1,7176.0,60,New customers
+C1250,5,45968.5,49,Champions
+C1251,1,2940.0,10,New customers
+C1256,1,1463.0,325,One-time (lapsed)
+C1257,1,7060.0,136,One-time (lapsed)
+C1258,2,4497.0,127,Potential loyalists
+C1272,1,10016.5,254,One-time (lapsed)
+C1274,6,55635.5,2,Champions
+C1276,1,6462.5,297,One-time (lapsed)
+C1277,1,3460.0,569,One-time (lapsed)
+C1278,3,4744.5,12,Champions
+C1281,1,7029.0,340,One-time (lapsed)
+C1282,1,782.0,299,One-time (lapsed)
+C1285,4,19439.0,100,Loyal (quiet lately)
+C1291,1,3046.0,48,New customers
+C1292,2,3463.0,53,Potential loyalists
+C1296,1,8180.5,102,One-time (lapsed)
+C1297,7,70160.5,34,Champions
+C1302,1,532.0,46,New customers
+C1303,3,26590.0,216,Loyal (quiet lately)
+C1305,9,47665.0,48,Champions
+C1307,1,384.0,77,New customers
+C1309,1,1206.5,104,One-time (lapsed)
+C1313,2,2277.0,387,At risk
+C1316,3,19252.0,9,Champions
+C1317,3,12833.0,19,Champions
+C1318,1,1406.0,453,One-time (lapsed)
+C1320,1,5631.5,48,New customers
+C1322,4,15036.5,86,Champions
+C1327,2,46859.0,326,At risk
+C1328,1,180.5,176,One-time (lapsed)
+C1329,4,19361.0,104,Loyal (quiet lately)
+C1335,1,1110.0,134,One-time (lapsed)
+C1336,1,2490.0,341,One-time (lapsed)
+C1338,2,5243.5,200,At risk
+C1340,1,11528.0,388,One-time (lapsed)
+C1344,1,1510.0,419,One-time (lapsed)
+C1345,2,7447.0,514,At risk
+C1348,1,2957.0,119,One-time (lapsed)
+C1351,4,48643.5,47,Champions
+C1352,4,61167.5,31,Champions
+C1353,2,13563.0,120,Potential loyalists
+C1358,1,1748.0,73,New customers
+C1359,3,8096.5,23,Champions
+C1360,2,10918.0,30,Potential loyalists
+C1365,5,31836.5,40,Champions
+C1366,2,2477.5,24,Potential loyalists
+C1367,2,4126.5,50,Potential loyalists
+C1368,1,684.0,100,One-time (lapsed)
+C1369,2,14437.5,132,Potential loyalists
+C1370,8,18016.5,76,Champions
+C1377,2,1820.0,185,At risk
+C1381,1,3733.5,370,One-time (lapsed)
+C1383,4,40906.5,5,Champions
+C1384,3,8597.0,94,Loyal (quiet lately)
+C1387,4,5585.5,92,Loyal (quiet lately)
+C1389,5,29613.0,18,Champions
+C1391,2,7398.0,176,Potential loyalists
+C1395,1,3316.5,417,One-time (lapsed)
+C1397,3,12850.0,230,Loyal (quiet lately)
+C1399,1,598.5,143,One-time (lapsed)
+C1402,15,107505.0,58,Champions
+C1403,2,2775.0,116,Potential loyalists
+C1405,2,18614.5,3,Potential loyalists
+C1406,1,5887.0,234,One-time (lapsed)
+C1412,1,360.0,45,New customers
+C1414,5,12891.0,50,Champions
+C1416,2,2716.0,356,At risk
+C1418,2,10280.0,17,Potential loyalists
+C1419,7,93364.5,231,Loyal (quiet lately)
+C1421,6,24582.0,54,Champions
+C1428,1,1422.0,246,One-time (lapsed)
+C1429,1,1340.0,141,One-time (lapsed)
+C1433,1,6548.5,21,New customers
+C1436,2,11844.0,93,Potential loyalists
+C1439,7,20965.5,16,Champions
+C1442,3,16250.5,183,Loyal (quiet lately)
+C1444,8,55201.5,41,Champions
+C1446,1,9808.0,431,One-time (lapsed)
+C1447,1,4765.0,87,New customers
+C1448,1,1387.0,288,One-time (lapsed)
+C1451,3,8867.0,68,Champions
+C1452,8,27236.5,100,Loyal (quiet lately)
+C1453,2,18134.5,45,Potential loyalists
+C1455,9,49488.5,14,Champions
+C1463,2,10567.0,102,Potential loyalists
+C1466,8,19924.0,169,Loyal (quiet lately)
+C1473,1,972.0,39,New customers
+C1474,3,5260.5,202,Loyal (quiet lately)
+C1476,3,28575.5,48,Champions
+C1479,1,1270.0,319,One-time (lapsed)
+C1482,3,4750.5,5,Champions
+C1483,1,18940.0,531,One-time (lapsed)
+C1484,6,27642.5,76,Champions
+C1490,2,19837.0,43,Potential loyalists
+C1491,2,3094.5,183,At risk
+C1493,5,11201.5,113,Loyal (quiet lately)
+C1495,3,14272.0,253,Loyal (quiet lately)
+C1496,10,56095.5,48,Champions
+C1497,5,27000.0,19,Champions
+C1503,1,1692.0,5,New customers
+C1508,2,2513.0,77,Potential loyalists
+C1510,1,2540.0,150,One-time (lapsed)
+C1518,3,27629.5,66,Champions
+C1520,1,2466.0,364,One-time (lapsed)
+C1521,1,7388.0,66,New customers
+C1523,1,4687.0,210,One-time (lapsed)
+C1527,5,22738.5,261,Loyal (quiet lately)
+C1529,1,510.0,200,One-time (lapsed)
+C1535,1,1740.0,578,One-time (lapsed)
+C1536,1,2477.0,365,One-time (lapsed)
+C1537,2,28402.0,49,Potential loyalists
+C1538,4,29668.0,5,Champions
+C1545,1,712.5,125,One-time (lapsed)
+C1546,12,37025.5,36,Champions
+C1548,7,68050.0,120,Loyal (quiet lately)
+C1552,1,2836.5,237,One-time (lapsed)
+C1553,6,20114.5,50,Champions
+C1556,4,9240.5,90,Champions
+C1557,3,17510.5,74,Champions
+C1558,3,20242.0,85,Champions
+C1561,4,9688.5,23,Champions
+C1564,4,5741.0,218,Loyal (quiet lately)
+C1566,5,23538.5,47,Champions
+C1572,1,4168.0,74,New customers
+C1576,11,60957.0,133,Loyal (quiet lately)
+C1580,7,18808.0,292,Loyal (quiet lately)
+C1581,2,15072.0,168,Potential loyalists
+C1582,3,14491.0,115,Loyal (quiet lately)
+C1583,3,7476.0,82,Champions
+C1584,20,64904.0,39,Champions
+C1590,2,6678.5,37,Potential loyalists
+C1594,1,637.5,90,New customers
+C1595,1,2277.0,724,One-time (lapsed)
+C1597,1,1840.0,265,One-time (lapsed)
+C1602,1,6920.0,287,One-time (lapsed)
+C1603,3,8754.0,149,Loyal (quiet lately)
+C1605,6,24179.0,353,Loyal (quiet lately)
+C1606,2,14113.5,45,Potential loyalists
+C1607,2,5112.5,33,Potential loyalists
+C1609,7,56658.5,128,Loyal (quiet lately)
+C1612,1,8572.5,388,One-time (lapsed)
+C1615,1,2403.5,176,One-time (lapsed)
+C1618,2,4648.0,405,At risk
+C1619,1,1940.0,484,One-time (lapsed)
+C1620,2,28577.0,70,Potential loyalists
+C1621,10,40840.5,189,Loyal (quiet lately)
+C1624,6,23604.5,319,Loyal (quiet lately)
+C1625,1,459.0,117,One-time (lapsed)
+C1626,1,2944.0,77,New customers
+C1630,9,48326.5,29,Champions
+C1631,3,9557.0,177,Loyal (quiet lately)
+C1632,2,8600.0,360,At risk
+C1633,1,1428.0,1,New customers
+C1635,2,4266.0,465,At risk
+C1637,6,31616.0,46,Champions
+C1642,5,32939.5,238,Loyal (quiet lately)
+C1645,5,40050.5,70,Champions
+C1647,2,3921.0,5,Potential loyalists
+C1648,1,1111.5,12,New customers
+C1650,1,35790.0,158,One-time (lapsed)
+C1652,1,7999.0,248,One-time (lapsed)
+C1653,2,18199.0,575,At risk
+C1660,1,12246.0,75,New customers
+C1661,5,21675.5,17,Champions
+C1662,1,6887.5,311,One-time (lapsed)
+C1666,1,5217.0,447,One-time (lapsed)
+C1668,4,11598.5,87,Champions
+C1669,1,1638.0,407,One-time (lapsed)
+C1670,3,772.0,220,Loyal (quiet lately)
+C1671,1,1026.0,42,New customers
+C1678,8,34871.0,44,Champions
+C1681,1,5588.5,65,New customers
+C1684,3,33359.0,572,Loyal (quiet lately)
+C1685,6,24366.5,46,Champions
+C1687,1,12599.0,71,New customers
+C1688,1,1124.0,10,New customers
+C1689,3,2412.0,84,Champions
+C1690,1,738.0,330,One-time (lapsed)
+C1694,6,25612.0,12,Champions
+C1697,2,14139.0,63,Potential loyalists
+C1698,2,3030.0,474,At risk
+C1699,7,29161.5,197,Loyal (quiet lately)
+C1700,2,16217.5,453,At risk
+C1702,17,82421.0,53,Champions
+C1704,4,8447.5,280,Loyal (quiet lately)
+C1705,3,27849.5,166,Loyal (quiet lately)
+C1709,4,20636.0,284,Loyal (quiet lately)
+C1710,1,9040.0,331,One-time (lapsed)
+C1714,1,5770.0,13,New customers
+C1716,1,14731.0,421,One-time (lapsed)
+C1718,1,2442.0,475,One-time (lapsed)
+C1719,3,23654.0,168,Loyal (quiet lately)
+C1720,3,10619.0,137,Loyal (quiet lately)
+C1723,1,450.5,22,New customers
+C1724,5,31345.0,7,Champions
+C1725,1,9779.0,110,One-time (lapsed)
+C1727,1,1206.5,579,One-time (lapsed)
+C1731,5,27117.0,42,Champions
+C1734,4,20319.5,262,Loyal (quiet lately)
+C1737,3,35457.5,54,Champions
+C1739,1,2034.0,34,New customers
+C1741,1,10512.0,231,One-time (lapsed)
+C1742,6,47525.5,32,Champions
+C1743,4,28530.0,473,Loyal (quiet lately)
+C1747,2,12474.0,484,At risk
+C1752,4,16976.5,26,Champions
+C1753,3,18903.0,619,Loyal (quiet lately)
+C1754,1,3287.0,39,New customers
+C1755,1,2333.0,14,New customers
+C1756,1,5481.5,10,New customers
+C1757,1,2137.5,146,One-time (lapsed)
+C1758,3,38201.0,378,Loyal (quiet lately)
+C1759,5,15101.0,378,Loyal (quiet lately)
+C1760,10,85261.0,342,Loyal (quiet lately)
+C1761,1,3859.0,265,One-time (lapsed)
+C1762,1,890.0,286,One-time (lapsed)
+C1767,4,27253.5,243,Loyal (quiet lately)
+C1768,4,18032.5,160,Loyal (quiet lately)
+C1770,4,56538.0,74,Champions
+C1771,3,7222.0,137,Loyal (quiet lately)
+C1776,2,7880.0,346,At risk
+C1778,1,207.0,679,One-time (lapsed)
+C1782,8,81420.0,46,Champions
+C1783,4,10138.5,146,Loyal (quiet lately)
+C1784,3,12327.0,237,Loyal (quiet lately)
+C1786,2,2693.0,673,At risk
+C1787,2,665.0,242,At risk
+C1795,1,3850.5,88,New customers
+C1796,1,7506.0,443,One-time (lapsed)
+C1797,8,52182.0,13,Champions
+C1800,2,14491.0,83,Potential loyalists
+C1802,1,503.5,90,New customers
+C1803,5,16887.5,25,Champions
+C1804,1,1343.0,686,One-time (lapsed)
+C1811,1,1729.0,193,One-time (lapsed)
+C1812,2,56418.0,434,At risk
+C1818,2,17914.0,53,Potential loyalists
+C1819,1,19716.0,44,New customers
+C1822,1,7020.0,222,One-time (lapsed)
+C1826,4,20349.0,84,Champions
+C1827,3,52242.0,511,Loyal (quiet lately)
+C1832,2,18650.0,40,Potential loyalists
+C1833,3,10633.0,207,Loyal (quiet lately)
+C1834,3,18849.0,313,Loyal (quiet lately)
+C1838,3,30765.0,118,Loyal (quiet lately)
+C1839,1,4351.0,63,New customers
+C1840,1,477.0,584,One-time (lapsed)
+C1841,2,985.0,523,At risk
+C1843,1,3184.5,51,New customers
+C1844,6,72543.0,97,Loyal (quiet lately)
+C1845,3,12065.5,438,Loyal (quiet lately)
+C1846,1,3659.0,350,One-time (lapsed)
+C1849,1,7037.0,593,One-time (lapsed)
+C1852,8,26608.5,1,Champions
+C1855,4,15516.5,88,Champions
+C1857,7,80996.0,39,Champions
+C1858,3,5871.0,65,Champions
+C1862,4,11525.0,6,Champions
+C1863,8,67393.5,17,Champions
+C1865,1,750.0,111,One-time (lapsed)
+C1866,1,5213.5,119,One-time (lapsed)
+C1868,5,10117.0,99,Loyal (quiet lately)
+C1870,1,1434.0,87,New customers
+C1871,1,2782.0,150,One-time (lapsed)
+C1872,9,37920.0,70,Champions
+C1874,10,35399.5,25,Champions
+C1875,2,3327.5,164,Potential loyalists
+C1877,1,1108.0,703,One-time (lapsed)
+C1878,2,5698.0,435,At risk
+C1880,1,3619.5,47,New customers
+C1889,1,280.5,50,New customers
+C1890,1,1930.0,436,One-time (lapsed)
+C1892,5,54592.0,75,Champions
+C1895,8,32139.0,163,Loyal (quiet lately)
+C1896,1,1206.5,413,One-time (lapsed)
+C1898,1,4287.5,305,One-time (lapsed)
+C1902,2,17130.0,222,At risk
+C1904,1,3267.0,606,One-time (lapsed)
+C1905,1,2924.0,384,One-time (lapsed)
+C1908,1,7860.0,181,One-time (lapsed)
+C1911,2,4463.5,501,At risk
+C1913,1,4066.0,423,One-time (lapsed)
+C1916,2,21023.5,52,Potential loyalists
+C1918,1,2260.0,634,One-time (lapsed)
+C1919,1,3810.0,270,One-time (lapsed)
+C1921,7,52099.5,24,Champions
+C1923,5,24405.0,201,Loyal (quiet lately)
+C1927,4,21504.0,57,Champions
+C1929,4,19661.5,49,Champions
+C1941,2,5890.0,194,At risk
+C1942,17,84869.0,5,Champions
+C1945,9,72837.5,46,Champions
+C1948,1,17706.0,201,One-time (lapsed)
+C1951,8,56024.0,82,Champions
+C1955,4,9079.5,76,Champions
+C1956,2,5029.5,86,Potential loyalists
+C1958,1,10184.0,364,One-time (lapsed)
+C1959,1,3086.0,515,One-time (lapsed)
+C1961,2,6577.0,285,At risk
+C1962,10,54065.5,66,Champions
+C1964,2,5480.0,62,Potential loyalists
+C1965,4,13420.5,385,Loyal (quiet lately)
+C1970,1,693.5,394,One-time (lapsed)
+C1971,1,7060.0,445,One-time (lapsed)
+C1972,2,2484.0,160,Potential loyalists
+C1974,6,35230.0,67,Champions
+C1977,2,1850.0,20,Potential loyalists
+C1980,8,33217.5,103,Loyal (quiet lately)
+C1981,12,41999.5,67,Champions
+C1988,4,38514.0,265,Loyal (quiet lately)
+C1989,4,15766.0,141,Loyal (quiet lately)
+C1991,2,14470.0,105,Potential loyalists
+C1992,1,2119.0,262,One-time (lapsed)
+C1995,2,15825.5,60,Potential loyalists
+C1998,1,150.0,250,One-time (lapsed)
+C2001,2,25600.0,572,At risk
+C2003,1,2270.0,409,One-time (lapsed)
+C2007,8,38432.5,32,Champions
+C2008,1,1737.0,66,New customers
+C2010,7,48973.0,16,Champions
+C2018,2,16923.0,52,Potential loyalists
+C2020,5,7455.0,22,Champions
+C2024,1,4096.5,326,One-time (lapsed)
+C2025,1,1816.0,46,New customers
+C2026,1,1140.0,80,New customers
+C2028,7,23102.0,17,Champions
+C2029,1,3733.5,472,One-time (lapsed)
+C2031,1,2024.0,43,New customers
+C2032,1,7239.0,156,One-time (lapsed)
+C2038,2,13089.0,400,At risk
+C2040,7,74598.5,73,Champions
+C2042,2,1490.0,398,At risk
+C2043,1,240.0,41,New customers
+C2044,2,5314.0,249,At risk
+C2045,2,16568.0,1,Potential loyalists
+C2046,4,5295.5,6,Champions
+C2048,1,3050.0,312,One-time (lapsed)
+C2051,17,98698.5,26,Champions
+C2052,1,8253.5,308,One-time (lapsed)
+C2056,1,3930.0,114,One-time (lapsed)
+C2057,1,16680.0,173,One-time (lapsed)
+C2060,1,657.0,501,One-time (lapsed)
+C2062,1,2142.0,43,New customers
+C2064,10,42099.5,42,Champions
+C2066,5,57138.5,145,Loyal (quiet lately)
+C2067,1,2821.0,204,One-time (lapsed)
+C2068,3,15207.0,79,Champions
+C2070,1,4151.5,58,New customers
+C2072,1,16366.5,15,New customers
+C2074,6,51004.0,25,Champions
+C2075,1,5382.5,442,One-time (lapsed)
+C2079,8,50081.5,111,Loyal (quiet lately)
+C2080,1,1144.5,452,One-time (lapsed)
+C2085,2,13870.0,593,At risk
+C2086,1,711.0,236,One-time (lapsed)
+C2092,2,11766.0,182,At risk
+C2094,1,972.0,9,New customers
+C2095,22,118678.0,15,Champions
+C2100,13,43777.0,11,Champions
+C2101,1,2947.0,423,One-time (lapsed)
+C2105,4,26457.0,174,Loyal (quiet lately)
+C2106,1,27463.0,655,One-time (lapsed)
+C2108,1,7860.0,648,One-time (lapsed)
+C2109,1,28782.0,15,New customers
+C2115,2,6139.5,133,Potential loyalists
+C2116,1,8711.0,156,One-time (lapsed)
+C2117,1,3910.0,235,One-time (lapsed)
+C2122,2,2891.0,9,Potential loyalists
+C2124,1,663.0,666,One-time (lapsed)
+C2125,1,4340.0,688,One-time (lapsed)
+C2127,2,4135.0,417,At risk
+C2128,4,33987.0,61,Champions
+C2129,6,69389.0,161,Loyal (quiet lately)
+C2134,4,21927.0,278,Loyal (quiet lately)
+C2135,2,11913.0,88,Potential loyalists
+C2137,3,3569.0,108,Loyal (quiet lately)
+C2139,1,300.0,80,New customers
+C2142,1,7773.5,291,One-time (lapsed)
+C2145,1,10760.0,284,One-time (lapsed)
+C2146,1,1921.0,626,One-time (lapsed)
+C2147,11,46627.5,18,Champions
+C2148,2,7482.0,41,Potential loyalists
+C2149,1,3980.5,255,One-time (lapsed)
+C2152,2,59178.0,40,Potential loyalists
+C2153,4,9955.5,77,Champions
+C2156,15,61927.0,85,Champions
+C2158,10,54573.5,11,Champions
+C2159,1,3631.5,76,New customers
+C2160,1,750.5,479,One-time (lapsed)
+C2161,5,27553.0,66,Champions
+C2165,5,64100.0,143,Loyal (quiet lately)
+C2166,7,9687.0,437,Loyal (quiet lately)
+C2168,1,913.5,35,New customers
+C2171,3,16011.5,36,Champions
+C2172,3,18203.5,119,Loyal (quiet lately)
+C2173,2,20076.0,190,At risk
+C2175,7,20114.5,75,Champions
+C2178,1,6191.0,109,One-time (lapsed)
+C2179,2,3310.0,331,At risk
+C2180,1,712.5,512,One-time (lapsed)
+C2181,7,33659.5,75,Champions
+C2182,4,10699.0,73,Champions
+C2183,2,892.5,189,At risk
+C2184,2,6604.5,4,Potential loyalists
+C2186,1,19180.0,116,One-time (lapsed)
+C2187,1,6540.5,678,One-time (lapsed)
+C2193,1,3287.0,214,One-time (lapsed)
+C2197,1,598.5,82,New customers
+C2199,3,7986.0,35,Champions
+C2201,4,7946.0,100,Loyal (quiet lately)
+C2205,2,15438.0,254,At risk
+C2206,1,2232.0,444,One-time (lapsed)
+C2208,3,7001.5,109,Loyal (quiet lately)
+C2209,1,3287.0,249,One-time (lapsed)
+C2210,1,456.0,108,One-time (lapsed)
+C2211,1,3850.0,372,One-time (lapsed)
+C2218,2,5823.5,8,Potential loyalists
+C2227,1,4971.0,451,One-time (lapsed)
+C2228,2,19200.0,55,Potential loyalists
+C2230,3,17489.0,413,Loyal (quiet lately)
+C2237,1,560.0,488,One-time (lapsed)
+C2238,1,4904.5,230,One-time (lapsed)
+C2241,1,782.0,88,New customers
+C2243,3,2826.5,26,Champions
+C2244,1,21723.5,241,One-time (lapsed)
+C2247,1,750.0,1,New customers
+C2248,1,3114.0,700,One-time (lapsed)
+C2251,1,6530.5,376,One-time (lapsed)
+C2259,1,598.5,87,New customers
+C2260,1,2716.0,7,New customers
+C2261,1,432.0,94,One-time (lapsed)
+C2263,1,3128.0,398,One-time (lapsed)
+C2264,1,9802.0,34,New customers
+C2270,1,977.0,464,One-time (lapsed)
+C2271,2,11206.0,147,Potential loyalists
+C2272,3,11635.0,46,Champions
+C2277,4,12598.0,88,Champions
+C2280,1,1770.0,121,One-time (lapsed)
+C2283,3,3093.5,58,Champions
+C2284,1,540.0,25,New customers
+C2288,1,1810.5,100,One-time (lapsed)
+C2292,2,20855.5,319,At risk
+C2294,2,3069.0,123,Potential loyalists
+C2295,1,981.0,529,One-time (lapsed)
+C2297,1,1998.0,41,New customers
+C2298,1,9348.5,433,One-time (lapsed)
+C2301,1,2906.0,224,One-time (lapsed)
+C2302,2,2296.0,18,Potential loyalists
+C2305,2,4034.0,24,Potential loyalists
+C2308,13,46595.5,5,Champions
+C2309,4,21931.0,321,Loyal (quiet lately)
+C2313,1,2400.5,393,One-time (lapsed)
+C2317,2,31003.0,57,Potential loyalists
+C2323,1,18922.0,480,One-time (lapsed)
+C2324,1,20416.0,6,New customers
+C2330,1,909.0,299,One-time (lapsed)
+C2332,1,540.0,502,One-time (lapsed)
+C2333,2,14316.0,63,Potential loyalists
+C2334,1,16680.0,190,One-time (lapsed)
+C2335,1,560.0,271,One-time (lapsed)
+C2336,2,37556.0,141,Potential loyalists
+C2340,3,9521.0,54,Champions
+C2341,1,1266.5,450,One-time (lapsed)
+C2344,3,49471.5,205,Loyal (quiet lately)
+C2347,1,3619.5,33,New customers
+C2348,1,17260.0,312,One-time (lapsed)
+C2350,11,96776.0,71,Champions
+C2351,4,22131.0,297,Loyal (quiet lately)
+C2354,9,23973.0,116,Loyal (quiet lately)
+C2355,1,780.0,370,One-time (lapsed)
+C2360,2,14919.0,20,Potential loyalists
+C2361,2,10748.0,61,Potential loyalists
+C2366,1,2403.5,376,One-time (lapsed)
+C2367,1,10512.0,134,One-time (lapsed)
+C2370,5,2803.5,450,Loyal (quiet lately)
+C2375,8,38120.5,12,Champions
+C2376,1,3312.5,126,One-time (lapsed)
+C2379,3,25086.0,305,Loyal (quiet lately)
+C2380,6,19138.5,137,Loyal (quiet lately)
+C2382,9,38895.5,62,Champions
+C2385,4,20753.0,148,Loyal (quiet lately)
+C2386,3,9336.5,103,Loyal (quiet lately)
+C2391,1,4942.0,627,One-time (lapsed)
+C2393,8,39626.5,64,Champions
+C2394,1,7200.0,304,One-time (lapsed)
+C2397,1,750.0,444,One-time (lapsed)
+C2398,1,160.0,629,One-time (lapsed)
+C2399,6,50968.0,54,Champions
+C2400,2,9917.0,74,Potential loyalists
+C2403,4,22640.5,53,Champions
+C2404,1,25746.0,373,One-time (lapsed)
+C2411,2,4450.0,97,Potential loyalists
+C2413,2,34056.0,704,At risk
+C2419,3,21061.0,112,Loyal (quiet lately)
+C2423,12,92319.5,21,Champions
+C2427,3,20103.5,96,Loyal (quiet lately)
+C2428,1,1529.5,311,One-time (lapsed)
+C2430,4,17055.5,63,Champions
+C2432,2,2217.0,148,Potential loyalists
+C2433,4,51240.0,111,Loyal (quiet lately)
+C2434,4,24196.0,7,Champions
+C2435,9,50407.0,59,Champions
+C2436,1,5173.5,109,One-time (lapsed)
+C2437,3,8678.5,13,Champions
+C2442,6,10010.5,1,Champions
+C2443,3,15934.0,5,Champions
+C2444,4,27290.0,2,Champions
+C2445,2,1694.0,433,At risk
+C2447,1,8030.0,27,New customers
+C2448,3,11947.5,149,Loyal (quiet lately)
+C2450,1,3128.0,150,One-time (lapsed)
+C2454,2,4452.0,456,At risk
+C2455,8,48517.5,12,Champions
+C2458,1,400.0,188,One-time (lapsed)
+C2460,3,23278.5,105,Loyal (quiet lately)
+C2465,10,26669.5,7,Champions
+C2466,19,102695.0,140,Loyal (quiet lately)
+C2467,4,62042.0,84,Champions
+C2469,2,49566.0,672,At risk
+C2471,8,32781.0,19,Champions
+C2472,1,5284.5,180,One-time (lapsed)
+C2475,3,6927.0,151,Loyal (quiet lately)
+C2479,4,37954.0,382,Loyal (quiet lately)
+C2481,1,530.0,45,New customers
+C2483,1,3287.0,57,New customers
+C2487,2,4125.5,118,Potential loyalists
+C2490,1,17393.0,146,One-time (lapsed)
+C2493,11,75516.5,53,Champions
+C2495,1,1060.0,125,One-time (lapsed)
+C2497,1,180.0,329,One-time (lapsed)
+C2499,6,44021.5,16,Champions
+C2500,2,14360.0,61,Potential loyalists
+C2503,1,7563.5,20,New customers
+C2504,1,1214.5,232,One-time (lapsed)
+C2515,2,8040.0,158,Potential loyalists
+C2517,1,1833.0,283,One-time (lapsed)
+C2525,1,3733.5,52,New customers
+C2529,3,11312.5,135,Loyal (quiet lately)
+C2531,2,6536.0,403,At risk
+C2535,19,75253.5,77,Champions
+C2536,2,11968.0,366,At risk
+C2540,2,10608.5,136,Potential loyalists
+C2541,1,6820.0,304,One-time (lapsed)
+C2542,4,26336.5,79,Champions
+C2543,1,5760.0,705,One-time (lapsed)
+C2546,9,65996.0,133,Loyal (quiet lately)
+C2547,1,1230.0,174,One-time (lapsed)
+C2549,6,55984.0,108,Loyal (quiet lately)
+C2550,3,10812.0,19,Champions
+C2551,1,6379.0,139,One-time (lapsed)
+C2555,6,11390.5,48,Champions
+C2556,1,23282.0,31,New customers
+C2557,2,15518.0,199,At risk
+C2560,2,3727.0,75,Potential loyalists
+C2563,1,8376.0,219,One-time (lapsed)
+C2568,1,722.0,497,One-time (lapsed)
+C2570,1,4046.0,184,One-time (lapsed)
+C2574,1,11096.0,126,One-time (lapsed)
+C2578,1,822.0,133,One-time (lapsed)
+C2579,1,150.0,22,New customers
+C2580,2,17069.5,42,Potential loyalists
+C2583,5,24177.0,557,Loyal (quiet lately)
+C2584,4,52190.5,71,Champions
+C2586,7,49558.0,67,Champions
+C2588,2,5078.5,54,Potential loyalists
+C2589,1,1428.0,34,New customers
+C2591,1,13989.0,536,One-time (lapsed)
+C2593,8,29695.5,83,Champions
+C2594,3,37212.0,83,Champions
+C2595,1,1547.0,33,New customers
+C2596,1,4533.5,83,New customers
+C2597,1,1820.0,530,One-time (lapsed)
+C2602,4,19617.0,13,Champions
+C2603,4,3984.0,150,Loyal (quiet lately)
+C2609,5,13263.5,248,Loyal (quiet lately)
+C2610,7,38012.0,44,Champions
+C2611,2,5741.0,36,Potential loyalists
+C2616,1,5882.0,399,One-time (lapsed)
+C2620,6,23931.0,191,Loyal (quiet lately)
+C2622,6,25214.5,368,Loyal (quiet lately)
+C2624,1,530.0,343,One-time (lapsed)
+C2625,2,3447.5,47,Potential loyalists
+C2627,1,1210.0,356,One-time (lapsed)
+C2628,4,12816.5,133,Loyal (quiet lately)
+C2632,1,16728.0,616,One-time (lapsed)
+C2635,1,1090.0,113,One-time (lapsed)
+C2636,1,1692.0,172,One-time (lapsed)
+C2637,2,11430.0,437,At risk
+C2640,1,712.5,180,One-time (lapsed)
+C2641,1,2260.0,129,One-time (lapsed)
+C2643,5,44004.5,85,Champions
+C2648,1,2260.0,362,One-time (lapsed)
+C2649,1,18691.0,336,One-time (lapsed)
+C2652,1,24849.5,22,New customers
+C2654,5,30854.5,14,Champions
+C2656,1,2024.0,512,One-time (lapsed)
+C2657,3,4446.0,211,Loyal (quiet lately)
+C2659,8,55986.5,4,Champions
+C2660,6,32401.5,12,Champions
+C2665,2,2040.0,104,Potential loyalists
+C2666,3,14557.5,105,Loyal (quiet lately)
+C2667,1,450.0,290,One-time (lapsed)
+C2668,4,10250.0,89,Champions
+C2669,4,24696.5,67,Champions
+C2673,15,118482.0,82,Champions
+C2678,1,6681.0,209,One-time (lapsed)
+C2680,4,12289.0,109,Loyal (quiet lately)
+C2684,5,19857.5,9,Champions
+C2686,1,1940.0,317,One-time (lapsed)
+C2688,4,35584.0,286,Loyal (quiet lately)
+C2692,1,6543.0,11,New customers
+C2693,8,27240.0,85,Champions
+C2696,20,105167.0,38,Champions
+C2705,19,94263.5,1,Champions
+C2706,3,17772.0,76,Champions
+C2711,1,9384.0,120,One-time (lapsed)
+C2713,1,675.0,389,One-time (lapsed)
+C2714,1,1732.0,193,One-time (lapsed)
+C2715,6,27787.0,201,Loyal (quiet lately)
+C2716,6,43845.0,65,Champions
+C2719,1,1472.0,427,One-time (lapsed)
+C2724,1,9130.0,422,One-time (lapsed)
+C2729,1,450.0,246,One-time (lapsed)
+C2732,3,10275.5,305,Loyal (quiet lately)
+C2734,8,71641.0,88,Champions
+C2735,1,1079.5,76,New customers
+C2748,3,12593.0,208,Loyal (quiet lately)
+C2750,4,18959.5,79,Champions
+C2751,3,5755.0,15,Champions
+C2752,3,37168.5,509,Loyal (quiet lately)
+C2756,2,3146.0,104,Potential loyalists
+C2757,1,926.5,11,New customers
+C2760,1,3048.0,38,New customers
+C2761,10,62584.5,12,Champions
+C2763,2,7141.5,107,Potential loyalists
+C2764,1,3119.0,277,One-time (lapsed)
+C2765,6,42135.5,203,Loyal (quiet lately)
+C2767,2,7950.0,68,Potential loyalists
+C2768,4,37379.0,4,Champions
+C2770,1,1028.5,327,One-time (lapsed)
+C2771,3,5652.5,40,Champions
+C2772,3,18333.5,109,Loyal (quiet lately)
+C2773,2,11351.5,4,Potential loyalists
+C2778,1,1930.0,104,One-time (lapsed)
+C2779,3,8033.0,117,Loyal (quiet lately)
+C2780,1,2412.5,62,New customers
+C2782,6,59741.5,19,Champions
+C2783,2,16827.0,59,Potential loyalists
+C2786,4,12020.0,125,Loyal (quiet lately)
+C2788,2,5402.5,7,Potential loyalists
+C2791,4,19041.0,21,Champions
+C2794,1,200.0,95,One-time (lapsed)
+C2795,3,13476.0,43,Champions
+C2802,2,17400.0,128,Potential loyalists
+C2803,1,8440.5,83,New customers
+C2811,5,17038.5,269,Loyal (quiet lately)
+C2812,1,2116.5,440,One-time (lapsed)
+C2816,1,12263.0,185,One-time (lapsed)
+C2818,1,2914.5,449,One-time (lapsed)
+C2819,5,63830.5,129,Loyal (quiet lately)
+C2820,5,24767.5,10,Champions
+C2824,6,13526.5,31,Champions
+C2825,1,3618.0,296,One-time (lapsed)
+C2835,3,55965.0,125,Loyal (quiet lately)
+C2836,1,12660.0,333,One-time (lapsed)
+C2839,2,4043.5,45,Potential loyalists
+C2851,2,13962.5,571,At risk
+C2852,2,5011.0,232,At risk
+C2853,7,37168.0,201,Loyal (quiet lately)
+C2854,6,40607.0,201,Loyal (quiet lately)
+C2856,1,4227.0,258,One-time (lapsed)
+C2857,7,17800.0,174,Loyal (quiet lately)
+C2859,1,5266.5,332,One-time (lapsed)
+C2864,1,17045.0,298,One-time (lapsed)
+C2872,1,6426.0,399,One-time (lapsed)
+C2873,2,17906.5,35,Potential loyalists
+C2876,1,1083.0,414,One-time (lapsed)
+C2878,21,167779.0,25,Champions
+C2879,2,1482.0,257,At risk
+C2880,1,2032.0,95,One-time (lapsed)
+C2882,2,5187.0,595,At risk
+C2883,1,12795.5,48,New customers
+C2884,3,19652.0,386,Loyal (quiet lately)
+C2888,9,42840.0,58,Champions
+C2890,1,427.5,154,One-time (lapsed)
+C2891,4,32320.0,333,Loyal (quiet lately)
+C2892,3,13645.0,47,Champions
+C2902,3,6350.5,93,Loyal (quiet lately)
+C2907,1,1890.5,571,One-time (lapsed)
+C2908,4,6621.5,39,Champions
+C2909,5,20136.5,74,Champions
+C2912,1,3606.0,142,One-time (lapsed)
+C2914,1,2086.5,79,New customers
+C2918,1,730.0,48,New customers
+C2920,1,5208.0,60,New customers
+C2921,4,24528.5,54,Champions
+C2922,6,83128.0,75,Champions
+C2923,2,7145.0,47,Potential loyalists
+C2924,5,30569.0,39,Champions
+C2925,1,3959.5,524,One-time (lapsed)
+C2927,4,9037.0,44,Champions
+C2928,2,10477.5,92,Potential loyalists
+C2937,1,1510.5,182,One-time (lapsed)
+C2938,18,147353.0,21,Champions
+C2939,3,15060.0,54,Champions
+C2942,8,60570.0,9,Champions
+C2943,1,3312.0,284,One-time (lapsed)
+C2944,2,4452.5,432,At risk
+C2945,1,901.0,473,One-time (lapsed)
+C2950,3,25200.5,21,Champions
+C2955,4,4439.5,90,Champions
+C2957,1,1992.0,92,One-time (lapsed)
+C2960,10,55754.0,19,Champions
+C2963,2,3584.0,152,Potential loyalists
+C2966,1,351.0,66,New customers
+C2967,2,7309.0,488,At risk
+C2971,2,4856.0,118,Potential loyalists
+C2973,1,13657.5,67,New customers
+C2974,1,2392.5,16,New customers
+C2975,1,1430.0,295,One-time (lapsed)
+C2976,1,11107.5,2,New customers
+C2980,3,7198.5,2,Champions
+C2984,4,52181.5,40,Champions
+C2985,1,560.0,590,One-time (lapsed)
+C2986,1,3930.0,584,One-time (lapsed)
+C2991,1,4068.0,71,New customers
+C2996,6,56299.0,9,Champions
+C2997,5,27854.5,12,Champions
+C2998,2,11355.0,391,At risk
+C2999,1,19176.0,36,New customers
+C3002,2,7843.5,95,Potential loyalists
+C3006,2,34300.5,38,Potential loyalists
+C3008,3,37293.0,316,Loyal (quiet lately)
+C3011,6,9876.0,38,Champions
+C3012,8,41324.0,6,Champions
+C3013,1,480.0,469,One-time (lapsed)
+C3014,2,1460.0,146,Potential loyalists
+C3017,4,33137.5,236,Loyal (quiet lately)
+C3023,4,17465.0,106,Loyal (quiet lately)
+C3024,3,11904.5,113,Loyal (quiet lately)
+C3025,1,1110.0,666,One-time (lapsed)
+C3027,5,34978.5,434,Loyal (quiet lately)
+C3028,3,6212.0,386,Loyal (quiet lately)
+C3030,6,24231.5,42,Champions
+C3032,7,20761.0,23,Champions
+C3035,2,8431.5,64,Potential loyalists
+C3037,1,6737.0,284,One-time (lapsed)
+C3042,2,1143.5,275,At risk
+C3044,10,33657.5,126,Loyal (quiet lately)
+C3045,4,23242.0,79,Champions
+C3047,7,43980.5,287,Loyal (quiet lately)
+C3049,1,750.5,433,One-time (lapsed)
+C3053,1,5688.0,239,One-time (lapsed)
+C3054,1,26259.5,444,One-time (lapsed)
+C3057,2,6356.0,61,Potential loyalists
+C3064,1,3842.0,230,One-time (lapsed)
+C3065,2,6394.0,31,Potential loyalists
+C3068,9,42418.5,64,Champions
+C3069,1,2944.0,346,One-time (lapsed)
+C3070,1,6500.5,708,One-time (lapsed)
+C3071,1,9300.0,226,One-time (lapsed)
+C3074,6,24939.0,13,Champions
+C3076,1,18350.0,380,One-time (lapsed)
+C3079,11,35747.5,60,Champions
+C3081,2,6360.0,67,Potential loyalists
+C3082,2,4739.5,347,At risk
+C3083,1,3492.0,395,One-time (lapsed)
+C3084,4,11597.5,180,Loyal (quiet lately)
+C3086,1,4539.0,39,New customers
+C3089,3,4814.5,229,Loyal (quiet lately)
+C3090,1,530.0,45,New customers
+C3092,1,7341.0,645,One-time (lapsed)
+C3097,6,39128.0,161,Loyal (quiet lately)
+C3103,1,5940.0,7,New customers
+C3104,1,1683.5,107,One-time (lapsed)
+C3106,1,3478.5,61,New customers
+C3108,2,6954.5,185,At risk
+C3109,1,4960.0,53,New customers
+C3110,2,2193.0,11,Potential loyalists
+C3111,1,920.0,653,One-time (lapsed)
+C3114,3,5060.0,104,Loyal (quiet lately)
+C3115,5,24546.0,228,Loyal (quiet lately)
+C3117,1,5281.5,129,One-time (lapsed)
+C3118,1,3106.5,38,New customers
+C3121,2,685.5,426,At risk
+C3122,1,6748.0,265,One-time (lapsed)
+C3123,1,532.0,201,One-time (lapsed)
+C3124,3,24615.0,321,Loyal (quiet lately)
+C3125,1,370.5,417,One-time (lapsed)
+C3126,1,504.0,67,New customers
+C3128,1,2198.5,180,One-time (lapsed)
+C3130,1,15320.0,9,New customers
+C3131,1,342.0,6,New customers
+C3132,1,2530.0,513,One-time (lapsed)
+C3133,1,5822.0,395,One-time (lapsed)
+C3136,6,24708.5,79,Champions
+C3138,1,4063.0,558,One-time (lapsed)
+C3143,1,9514.0,312,One-time (lapsed)
+C3152,1,2094.0,87,New customers
+C3154,5,27585.5,142,Loyal (quiet lately)
+C3156,1,6914.0,252,One-time (lapsed)
+C3157,1,4068.0,88,New customers
+C3159,1,9459.0,90,New customers
+C3164,1,11074.0,211,One-time (lapsed)
+C3168,3,31935.5,69,Champions
+C3173,7,42261.5,34,Champions
+C3175,8,60280.5,2,Champions
+C3180,16,57684.0,39,Champions
+C3181,1,1139.0,709,One-time (lapsed)
+C3183,1,26212.5,122,One-time (lapsed)
+C3185,1,730.0,706,One-time (lapsed)
+C3186,1,432.0,382,One-time (lapsed)
+C3188,1,171.0,6,New customers
+C3194,1,433.5,7,New customers
+C3198,2,16448.5,246,At risk
+C3202,1,6480.0,82,New customers
+C3203,2,18471.0,10,Potential loyalists
+C3209,1,6243.0,110,One-time (lapsed)
+C3211,1,1984.0,174,One-time (lapsed)
+C3213,1,3287.0,240,One-time (lapsed)
+C3214,4,21720.0,167,Loyal (quiet lately)
+C3217,2,10960.0,451,At risk
+C3225,7,8669.5,3,Champions
+C3227,3,17086.0,92,Loyal (quiet lately)
+C3233,8,64713.5,42,Champions
+C3236,1,900.0,35,New customers
+C3237,7,28735.0,51,Champions
+C3239,10,43075.0,33,Champions
+C3246,2,5920.0,161,Potential loyalists
+C3248,2,15192.0,29,Potential loyalists
+C3252,6,70679.5,30,Champions
+C3256,3,38720.0,90,Champions
+C3257,2,9720.0,650,At risk
+C3258,1,2335.0,99,One-time (lapsed)
+C3269,2,6149.5,155,Potential loyalists
+C3270,1,3211.5,204,One-time (lapsed)
+C3273,4,14678.0,100,Loyal (quiet lately)
+C3274,4,9017.5,178,Loyal (quiet lately)
+C3275,26,104990.5,5,Champions
+C3276,1,675.0,224,One-time (lapsed)
+C3277,2,1384.0,91,Potential loyalists
+C3278,1,2147.0,165,One-time (lapsed)
+C3279,3,11444.5,387,Loyal (quiet lately)
+C3282,6,55426.0,58,Champions
+C3283,7,29236.0,287,Loyal (quiet lately)
+C3284,1,17097.0,438,One-time (lapsed)
+C3285,6,35312.5,20,Champions
+C3287,2,8912.5,83,Potential loyalists
+C3288,1,8280.0,387,One-time (lapsed)
+C3290,1,230.0,182,One-time (lapsed)
+C3296,4,26531.5,439,Loyal (quiet lately)
+C3297,1,2768.0,62,New customers
+C3302,1,5481.5,266,One-time (lapsed)
+C3304,1,503.5,417,One-time (lapsed)
+C3306,1,1230.0,62,New customers
+C3310,1,1275.0,191,One-time (lapsed)
+C3315,2,1840.5,78,Potential loyalists
+C3316,5,58293.5,249,Loyal (quiet lately)
+C3318,1,15846.0,432,One-time (lapsed)
+C3319,11,66729.0,66,Champions
+C3320,3,10804.0,26,Champions
+C3322,5,19479.0,110,Loyal (quiet lately)
+C3328,2,2341.5,134,Potential loyalists
+C3330,13,69269.0,73,Champions
+C3331,1,5390.0,320,One-time (lapsed)
+C3334,1,4598.0,236,One-time (lapsed)
+C3337,1,11201.0,67,New customers
+C3341,1,999.0,64,New customers
+C3345,7,70130.0,288,Loyal (quiet lately)
+C3347,1,3667.0,496,One-time (lapsed)
+C3350,1,920.0,573,One-time (lapsed)
+C3353,1,313.5,215,One-time (lapsed)
+C3360,2,9650.0,90,Potential loyalists
+C3362,1,1206.5,442,One-time (lapsed)
+C3363,1,1083.0,23,New customers
+C3367,2,14450.0,463,At risk
+C3368,3,11148.0,73,Champions
+C3371,1,5172.0,271,One-time (lapsed)
+C3374,7,18149.0,18,Champions
+C3384,1,1748.0,38,New customers
+C3385,9,47939.0,60,Champions
+C3386,5,14535.5,23,Champions
+C3387,1,2403.5,48,New customers
+C3388,2,3670.0,70,Potential loyalists
+C3392,2,5188.5,265,At risk
+C3393,1,612.0,87,New customers
+C3394,1,3910.5,132,One-time (lapsed)
+C3397,4,14583.0,72,Champions
+C3400,8,25225.0,22,Champions
+C3401,1,594.0,454,One-time (lapsed)
+C3403,1,21020.0,443,One-time (lapsed)
+C3405,4,13782.0,31,Champions
+C3406,2,4412.0,496,At risk
+C3407,2,17992.0,286,At risk
+C3408,1,1230.0,104,One-time (lapsed)
+C3410,6,14793.5,37,Champions
+C3414,2,16477.0,472,At risk
+C3416,2,18590.0,229,At risk
+C3418,1,3672.0,326,One-time (lapsed)
+C3419,3,6617.5,272,Loyal (quiet lately)
+C3420,1,2700.0,26,New customers
+C3421,3,18987.5,17,Champions
+C3423,1,3619.0,342,One-time (lapsed)
+C3425,1,40083.0,44,New customers
+C3428,2,3104.0,296,At risk
+C3429,2,66414.0,221,At risk
+C3434,1,1729.0,81,New customers
+C3435,2,3808.0,343,At risk
+C3438,5,29714.0,131,Loyal (quiet lately)
+C3442,6,32991.5,12,Champions
+C3444,1,2265.5,70,New customers
+C3446,2,4835.0,225,At risk
+C3447,2,18566.5,162,Potential loyalists
+C3449,5,6214.5,179,Loyal (quiet lately)
+C3453,1,2043.0,12,New customers
+C3454,2,7350.0,68,Potential loyalists
+C3456,1,5529.0,311,One-time (lapsed)
+C3457,1,1560.0,320,One-time (lapsed)
+C3459,1,6600.0,314,One-time (lapsed)
+C3460,1,5530.0,2,New customers
+C3461,8,32724.5,2,Champions
+C3467,6,71992.0,9,Champions
+C3468,1,1880.0,265,One-time (lapsed)
+C3471,1,5302.5,433,One-time (lapsed)
+C3473,1,858.5,32,New customers
+C3475,1,888.0,412,One-time (lapsed)
+C3477,6,24148.0,26,Champions
+C3478,1,1270.0,229,One-time (lapsed)
+C3479,1,4710.5,53,New customers
+C3480,7,68079.0,64,Champions
+C3481,1,1179.0,96,One-time (lapsed)
+C3482,4,18308.5,200,Loyal (quiet lately)
+C3483,4,15187.5,29,Champions
+C3488,5,14096.0,71,Champions
+C3491,1,1880.0,105,One-time (lapsed)
+C3493,6,8836.0,2,Champions
+C3494,1,8048.0,688,One-time (lapsed)
+C3496,2,1188.5,319,At risk
+C3497,2,11587.5,107,Potential loyalists
+C3499,1,5663.0,720,One-time (lapsed)
+C3502,1,6912.0,429,One-time (lapsed)
+C3503,17,72587.0,73,Champions
+C3504,9,35218.5,4,Champions
+C3506,1,12708.0,81,New customers
+C3507,4,33506.0,82,Champions
+C3509,6,29075.5,28,Champions
+C3512,4,32637.0,65,Champions
+C3515,1,4641.0,13,New customers
+C3516,1,456.0,323,One-time (lapsed)
+C3520,1,7620.0,126,One-time (lapsed)
+C3522,3,9485.5,28,Champions
+C3527,1,3287.0,430,One-time (lapsed)
+C3530,2,4174.0,157,Potential loyalists
+C3533,1,3930.0,253,One-time (lapsed)
+C3536,1,2317.0,533,One-time (lapsed)
+C3540,2,7442.0,182,At risk
+C3542,2,1311.0,32,Potential loyalists
+C3543,1,3640.0,177,One-time (lapsed)
+C3544,1,6815.5,91,One-time (lapsed)
+C3545,1,2480.0,487,One-time (lapsed)
+C3551,1,1080.0,121,One-time (lapsed)
+C3552,1,6270.0,269,One-time (lapsed)
+C3553,1,476.0,138,One-time (lapsed)
+C3554,1,2403.5,232,One-time (lapsed)
+C3556,1,2106.0,259,One-time (lapsed)
+C3559,3,7550.0,74,Champions
+C3562,1,981.0,193,One-time (lapsed)
+C3565,1,3619.5,494,One-time (lapsed)
+C3567,1,476.0,368,One-time (lapsed)
+C3570,15,62336.0,61,Champions
+C3572,2,10209.5,47,Potential loyalists
+C3574,6,30472.5,18,Champions
+C3575,3,19332.0,127,Loyal (quiet lately)
+C3576,1,901.0,41,New customers
+C3582,6,33457.0,51,Champions
+C3585,3,45092.0,94,Loyal (quiet lately)
+C3594,1,560.0,253,One-time (lapsed)
+C3595,11,38819.0,6,Champions
+C3599,3,4564.5,323,Loyal (quiet lately)
+C3605,1,5648.0,39,New customers
+C3611,1,28213.5,61,New customers
+C3612,1,3619.5,728,One-time (lapsed)
+C3613,1,8901.0,119,One-time (lapsed)
+C3614,1,21693.0,158,One-time (lapsed)
+C3618,1,3496.5,124,One-time (lapsed)
+C3625,8,93920.0,19,Champions
+C3635,1,5921.0,612,One-time (lapsed)
+C3639,1,3930.0,110,One-time (lapsed)
+C3646,1,3733.5,75,New customers
+C3648,2,17873.0,38,Potential loyalists
+C3649,3,16170.0,88,Champions
+C3652,8,56106.5,40,Champions
+C3654,2,8200.0,97,Potential loyalists
+C3655,5,12329.5,100,Loyal (quiet lately)
+C3656,1,2841.0,411,One-time (lapsed)
+C3662,9,52576.5,55,Champions
+C3664,1,297.0,79,New customers
+C3667,1,5662.5,217,One-time (lapsed)
+C3668,1,7949.0,389,One-time (lapsed)
+C3669,3,13244.5,341,Loyal (quiet lately)
+C3673,4,13668.0,118,Loyal (quiet lately)
+C3676,1,4037.5,461,One-time (lapsed)
+C3679,1,18844.0,90,New customers
+C3681,1,190.0,6,New customers
+C3682,1,1610.0,670,One-time (lapsed)
+C3686,2,7537.0,30,Potential loyalists
+C3688,1,3870.0,371,One-time (lapsed)
+C3689,1,2522.0,182,One-time (lapsed)
+C3693,1,2142.0,443,One-time (lapsed)
+C3696,1,135.0,21,New customers
+C3699,1,1054.5,221,One-time (lapsed)
+C3701,2,2920.0,19,Potential loyalists
+C3703,1,2044.5,197,One-time (lapsed)
+C3704,5,43566.0,26,Champions
+C3705,1,3537.0,193,One-time (lapsed)
+C3708,1,2193.0,347,One-time (lapsed)
+C3710,3,6218.0,119,Loyal (quiet lately)
+C3711,1,1975.0,38,New customers
+C3713,6,43862.5,381,Loyal (quiet lately)
+C3714,1,1977.5,28,New customers
+C3718,5,23206.5,47,Champions
+C3719,1,432.0,727,One-time (lapsed)
+C3720,5,26112.0,168,Loyal (quiet lately)
+C3722,1,1692.5,715,One-time (lapsed)
+C3726,1,1110.0,242,One-time (lapsed)
+C3727,1,5794.5,17,New customers
+C3729,1,1160.0,132,One-time (lapsed)
+C3730,3,11346.0,26,Champions
+C3735,6,40215.0,33,Champions
+C3736,2,2411.0,80,Potential loyalists
+C3741,6,40333.0,56,Champions
+C3745,6,35935.0,132,Loyal (quiet lately)
+C3746,6,20588.0,240,Loyal (quiet lately)
+C3748,3,3770.5,89,Champions
+C3749,3,37938.0,258,Loyal (quiet lately)
+C3752,1,3986.0,194,One-time (lapsed)
+C3755,1,33360.0,476,One-time (lapsed)
+C3758,2,5699.5,139,Potential loyalists
+C3759,6,58242.5,79,Champions
+C3760,2,19553.0,217,At risk
+C3765,5,41156.0,265,Loyal (quiet lately)
+C3766,4,14229.0,177,Loyal (quiet lately)
+C3767,1,3952.0,12,New customers
+C3769,2,3000.0,45,Potential loyalists
+C3770,22,98564.0,38,Champions
+C3773,1,195.5,456,One-time (lapsed)
+C3777,1,390.0,326,One-time (lapsed)
+C3778,1,1983.0,80,New customers
+C3779,3,34609.0,35,Champions
+C3782,2,1350.0,92,Potential loyalists
+C3785,4,7282.5,156,Loyal (quiet lately)
+C3786,1,2260.0,443,One-time (lapsed)
+C3790,1,15900.0,687,One-time (lapsed)
+C3793,4,10688.5,74,Champions
+C3796,9,55459.0,6,Champions
+C3799,2,13748.0,33,Potential loyalists
+C3800,3,9068.5,9,Champions
+C3802,1,1656.0,443,One-time (lapsed)
+C3803,1,2025.0,314,One-time (lapsed)
+C3804,2,13787.0,510,At risk
+C3805,1,2268.0,74,New customers
+C3808,1,2394.0,171,One-time (lapsed)
+C3810,1,2137.5,20,New customers
+C3813,14,74714.0,16,Champions
+C3814,1,2270.0,516,One-time (lapsed)
+C3815,1,1035.5,110,One-time (lapsed)
+C3816,2,13129.0,108,Potential loyalists
+C3819,1,4227.0,137,One-time (lapsed)
+C3820,1,5876.5,161,One-time (lapsed)
+C3824,2,14486.0,109,Potential loyalists
+C3826,6,28603.5,7,Champions
+C3828,5,16255.5,250,Loyal (quiet lately)
+C3829,6,34355.0,64,Champions
+C3830,12,122063.0,42,Champions
+C3831,6,39945.5,363,Loyal (quiet lately)
+C3833,2,1848.0,70,Potential loyalists
+C3837,2,4367.0,384,At risk
+C3838,2,12001.0,466,At risk
+C3841,10,36098.0,40,Champions
+C3842,3,15952.0,62,Champions
+C3843,3,11699.0,462,Loyal (quiet lately)
+C3846,3,12184.5,105,Loyal (quiet lately)
+C3847,1,11680.0,52,New customers
+C3857,1,981.0,222,One-time (lapsed)
+C3859,1,8422.5,401,One-time (lapsed)
+C3860,2,4040.0,202,At risk
+C3862,2,40713.0,639,At risk
+C3865,4,19856.5,33,Champions
+C3866,1,8636.5,81,New customers
+C3868,4,12177.0,148,Loyal (quiet lately)
+C3869,2,4702.0,20,Potential loyalists
+C3870,1,390.0,96,One-time (lapsed)
+C3871,2,1758.5,56,Potential loyalists
+C3877,5,25106.5,204,Loyal (quiet lately)
+C3879,2,20880.0,306,At risk
+C3880,7,36326.5,108,Loyal (quiet lately)
+C3882,1,1589.0,173,One-time (lapsed)
+C3883,1,2286.0,62,New customers
+C3884,5,23910.5,128,Loyal (quiet lately)
+C3885,4,23625.0,301,Loyal (quiet lately)
+C3890,1,2472.0,117,One-time (lapsed)
+C3892,1,1270.0,711,One-time (lapsed)
+C3893,3,10792.0,306,Loyal (quiet lately)
+C3897,7,72703.5,44,Champions
+C3898,21,73864.5,27,Champions
+C3899,3,10738.0,86,Champions
+C3903,2,23797.5,113,Potential loyalists
+C3904,1,4149.5,336,One-time (lapsed)
+C3907,1,637.5,38,New customers
+C3909,1,3287.0,225,One-time (lapsed)
+C3911,1,3819.0,160,One-time (lapsed)
+C3913,1,2577.0,604,One-time (lapsed)
+C3918,2,4604.0,114,Potential loyalists
+C3923,1,4406.0,399,One-time (lapsed)
+C3924,3,7198.0,98,Loyal (quiet lately)
+C3929,16,73430.0,23,Champions
+C3930,4,15937.5,4,Champions
+C3931,1,3860.0,382,One-time (lapsed)
+C3932,3,6455.0,15,Champions
+C3933,3,17158.0,48,Champions
+C3934,3,19406.5,125,Loyal (quiet lately)
+C3935,3,44570.5,548,Loyal (quiet lately)
+C3936,1,330.0,22,New customers
+C3937,1,926.5,48,New customers
+C3938,1,408.0,427,One-time (lapsed)
+C3940,6,38159.0,112,Loyal (quiet lately)
+C3941,9,37524.5,94,Loyal (quiet lately)
+C3942,1,8306.0,69,New customers
+C3944,1,1107.0,80,New customers
+C3948,3,41191.5,283,Loyal (quiet lately)
+C3950,4,11619.0,395,Loyal (quiet lately)
+C3954,1,760.0,20,New customers
+C3956,3,31982.5,9,Champions
+C3957,1,15195.0,97,One-time (lapsed)
+C3958,5,37793.0,89,Champions
+C3964,5,6875.5,36,Champions
+C3969,2,6297.0,67,Potential loyalists
+C3972,2,22995.0,69,Potential loyalists
+C3973,2,14526.0,60,Potential loyalists
+C3974,1,2481.5,72,New customers
+C3976,7,46722.0,162,Loyal (quiet lately)
+C3977,4,10916.0,341,Loyal (quiet lately)
+C3979,2,27167.0,439,At risk
+C3981,1,503.5,265,One-time (lapsed)
+C3983,2,22102.5,119,Potential loyalists
+C3992,2,17000.5,340,At risk
+C3995,2,7045.0,397,At risk
+C3997,2,5829.0,58,Potential loyalists
+C3998,1,5964.0,20,New customers
+C3999,1,47738.0,88,New customers
+C4000,3,15427.0,381,Loyal (quiet lately)
+C4001,2,16233.5,17,Potential loyalists
+C4002,2,3107.0,553,At risk
+C4006,1,1140.0,504,One-time (lapsed)
+C4010,1,16058.0,266,One-time (lapsed)
+C4011,2,12427.5,11,Potential loyalists
+C4012,13,92014.5,8,Champions
+C4013,1,8832.5,621,One-time (lapsed)
+C4014,11,61486.5,25,Champions
+C4015,1,3220.0,374,One-time (lapsed)
+C4016,2,12402.5,122,Potential loyalists
+C4017,2,2955.5,212,At risk
+C4021,4,32232.5,105,Loyal (quiet lately)
+C4025,3,33672.5,17,Champions
+C4032,1,5511.0,294,One-time (lapsed)
+C4035,2,3089.0,209,At risk
+C4038,5,31146.5,32,Champions
+C4039,1,535.5,82,New customers
+C4041,1,2740.0,504,One-time (lapsed)
+C4042,3,25585.0,34,Champions
+C4043,2,9356.0,346,At risk
+C4048,8,26439.0,259,Loyal (quiet lately)
+C4049,1,5139.0,74,New customers
+C4050,1,14082.0,412,One-time (lapsed)
+C4052,1,18046.0,109,One-time (lapsed)
+C4053,5,15460.0,346,Loyal (quiet lately)
+C4055,3,24977.5,151,Loyal (quiet lately)
+C4058,2,3222.5,85,Potential loyalists
+C4059,1,5175.0,91,One-time (lapsed)
+C4060,1,13251.5,433,One-time (lapsed)
+C4062,1,5211.0,29,New customers
+C4071,2,3386.0,115,Potential loyalists
+C4074,6,20847.5,76,Champions
+C4075,2,5228.5,302,At risk
+C4080,4,30757.0,146,Loyal (quiet lately)
+C4084,7,44696.0,195,Loyal (quiet lately)
+C4085,2,1121.5,314,At risk
+C4090,2,12188.0,287,At risk
+C4091,1,1207.0,120,One-time (lapsed)
+C4092,1,13090.5,450,One-time (lapsed)
+C4096,1,2898.0,309,One-time (lapsed)
+C4098,5,32158.0,41,Champions
+C4100,1,8224.0,8,New customers
+C4103,3,6896.5,523,Loyal (quiet lately)
+C4105,8,26134.5,108,Loyal (quiet lately)
+C4107,3,9707.0,182,Loyal (quiet lately)
+C4112,9,106281.0,24,Champions
+C4113,3,15036.5,58,Champions
+C4114,1,6187.0,29,New customers
+C4118,4,14482.5,91,Loyal (quiet lately)
+C4121,1,384.0,113,One-time (lapsed)
+C4124,14,95484.5,95,Loyal (quiet lately)
+C4127,6,25200.0,402,Loyal (quiet lately)
+C4132,5,27523.0,45,Champions
+C4138,2,16057.0,81,Potential loyalists
+C4140,1,1270.0,67,New customers
+C4142,2,11337.5,77,Potential loyalists
+C4152,2,33403.0,304,At risk
+C4156,3,14559.0,346,Loyal (quiet lately)
+C4159,2,4316.5,142,Potential loyalists
+C4164,5,14651.0,233,Loyal (quiet lately)
+C4165,1,480.0,470,One-time (lapsed)
+C4166,1,760.0,391,One-time (lapsed)
+C4169,3,17872.0,240,Loyal (quiet lately)
+C4173,5,29049.0,319,Loyal (quiet lately)
+C4174,4,44066.0,278,Loyal (quiet lately)
+C4175,3,16120.0,368,Loyal (quiet lately)
+C4178,9,30866.0,63,Champions
+C4180,3,21826.0,45,Champions
+C4190,2,3300.0,172,Potential loyalists
+C4191,11,76682.5,14,Champions
+C4195,1,382.5,171,One-time (lapsed)
+C4196,1,954.0,219,One-time (lapsed)
+C4199,4,21288.0,198,Loyal (quiet lately)
+C4202,4,13093.0,3,Champions
+C4205,3,13378.5,98,Loyal (quiet lately)
+C4207,1,5193.0,231,One-time (lapsed)
+C4211,2,9857.5,85,Potential loyalists
+C4212,1,1054.5,131,One-time (lapsed)
+C4213,2,5826.5,44,Potential loyalists
+C4214,8,31476.0,45,Champions
+C4215,12,127205.0,88,Champions
+C4218,1,1053.5,80,New customers
+C4221,2,617.5,100,Potential loyalists
+C4225,1,532.0,102,One-time (lapsed)
+C4232,6,14045.5,32,Champions
+C4233,1,5607.0,238,One-time (lapsed)
+C4235,1,3640.0,497,One-time (lapsed)
+C4237,4,23739.0,36,Champions
+C4241,1,8852.5,510,One-time (lapsed)
+C4243,1,3519.0,457,One-time (lapsed)
+C4246,10,71030.0,38,Champions
+C4248,1,918.0,311,One-time (lapsed)
+C4250,1,7739.0,572,One-time (lapsed)
+C4254,1,456.0,412,One-time (lapsed)
+C4255,3,6114.0,100,Loyal (quiet lately)
+C4257,1,7060.0,479,One-time (lapsed)
+C4258,1,1853.0,86,New customers
+C4259,1,432.0,28,New customers
+C4262,1,3238.5,74,New customers
+C4264,4,4915.5,60,Champions
+C4267,3,17489.5,34,Champions
+C4268,3,25291.0,27,Champions
+C4269,1,2564.0,196,One-time (lapsed)
+C4271,1,2831.0,445,One-time (lapsed)
+C4272,2,5514.0,131,Potential loyalists
+C4273,2,4141.5,240,At risk
+C4274,3,4619.0,71,Champions
+C4277,1,190.0,729,One-time (lapsed)
+C4278,9,33609.5,62,Champions
+C4279,7,23307.5,185,Loyal (quiet lately)
+C4281,1,6681.0,415,One-time (lapsed)
+C4283,1,4814.0,351,One-time (lapsed)
+C4285,14,70455.0,33,Champions
+C4286,3,16653.5,60,Champions
+C4289,2,2460.0,10,Potential loyalists
+C4291,1,2156.5,4,New customers
+C4292,1,1080.0,277,One-time (lapsed)
+C4293,2,11096.0,67,Potential loyalists
+C4297,5,32087.0,27,Champions
+C4299,1,999.0,607,One-time (lapsed)
+C4301,8,61688.0,57,Champions
+C4302,6,11558.5,37,Champions
+C4305,4,8456.0,14,Champions
+C4308,4,5273.0,69,Champions
+C4311,8,66689.0,62,Champions
+C4313,1,2530.0,668,One-time (lapsed)
+C4314,13,37464.5,39,Champions
+C4315,1,1350.0,235,One-time (lapsed)
+C4316,2,8643.0,57,Potential loyalists
+C4318,1,16560.0,109,One-time (lapsed)
+C4320,1,5382.0,452,One-time (lapsed)
+C4321,2,8577.5,68,Potential loyalists
+C4322,1,480.0,302,One-time (lapsed)
+C4330,13,84321.0,25,Champions
+C4340,3,16821.0,7,Champions
+C4343,5,20650.5,270,Loyal (quiet lately)
+C4345,1,1944.0,41,New customers
+C4348,1,2240.5,727,One-time (lapsed)
+C4349,1,11111.0,389,One-time (lapsed)
+C4352,2,21236.5,50,Potential loyalists
+C4353,9,46212.0,33,Champions
+C4356,2,9277.5,84,Potential loyalists
+C4360,1,12226.0,139,One-time (lapsed)
+C4361,4,9170.0,51,Champions
+C4362,6,10611.0,141,Loyal (quiet lately)
+C4366,4,71635.0,73,Champions
+C4367,14,70383.0,80,Champions
+C4372,2,22277.5,80,Potential loyalists
+C4373,5,25977.0,93,Loyal (quiet lately)
+C4378,9,123319.0,39,Champions
+C4381,1,16587.0,68,New customers
+C4382,2,1970.0,191,At risk
+C4383,1,1896.0,217,One-time (lapsed)
+C4385,1,6354.0,319,One-time (lapsed)
+C4388,4,18617.5,62,Champions
+C4393,1,5770.0,546,One-time (lapsed)
+C4394,6,45321.5,90,Champions
+C4396,6,29157.0,14,Champions
+C4397,1,4734.0,282,One-time (lapsed)
+C4398,4,16807.5,171,Loyal (quiet lately)
+C4400,10,73683.0,7,Champions
+C4401,1,503.5,166,One-time (lapsed)
+C4402,10,37305.0,66,Champions
+C4406,1,9197.0,291,One-time (lapsed)
+C4407,1,540.0,16,New customers
+C4410,1,14066.0,371,One-time (lapsed)
+C4413,1,24738.0,403,One-time (lapsed)
+C4415,6,27453.0,6,Champions
+C4418,3,11250.0,500,Loyal (quiet lately)
+C4419,4,43573.0,392,Loyal (quiet lately)
+C4425,12,64901.0,130,Loyal (quiet lately)
+C4427,1,1210.0,394,One-time (lapsed)
+C4428,5,24720.5,29,Champions
+C4432,3,6754.0,201,Loyal (quiet lately)
+C4433,1,15748.0,395,One-time (lapsed)
+C4437,1,195.5,183,One-time (lapsed)
+C4438,2,4144.0,214,At risk
+C4440,1,3733.5,338,One-time (lapsed)
+C4441,2,2204.0,313,At risk
+C4443,9,32940.0,61,Champions
+C4444,3,11237.0,175,Loyal (quiet lately)
+C4449,1,3206.5,74,New customers
+C4456,1,1948.0,413,One-time (lapsed)
+C4458,5,44686.5,88,Champions
+C4459,1,3350.0,4,New customers
+C4461,6,37105.5,51,Champions
+C4463,3,11904.0,32,Champions
+C4465,1,480.0,31,New customers
+C4468,1,1850.0,458,One-time (lapsed)
+C4471,1,480.0,674,One-time (lapsed)
+C4473,1,1270.0,196,One-time (lapsed)
+C4476,7,19992.5,45,Champions
+C4480,4,4331.5,67,Champions
+C4481,2,8048.5,255,At risk
+C4482,1,1241.0,678,One-time (lapsed)
+C4484,2,4696.0,34,Potential loyalists
+C4488,6,66017.5,33,Champions
+C4490,1,981.0,187,One-time (lapsed)
+C4493,1,21016.0,284,One-time (lapsed)
+C4494,2,3659.0,28,Potential loyalists
+C4495,1,5884.0,70,New customers
+C4500,1,6707.0,168,One-time (lapsed)
+C4505,1,7060.0,152,One-time (lapsed)
+C4507,2,12380.0,108,Potential loyalists
+C4509,1,8116.0,445,One-time (lapsed)
+C4510,4,19421.5,49,Champions
+C4511,2,8794.0,45,Potential loyalists
+C4512,3,11374.0,225,Loyal (quiet lately)
+C4513,4,8938.0,282,Loyal (quiet lately)
+C4515,13,56069.5,13,Champions
+C4516,4,30433.0,377,Loyal (quiet lately)
+C4519,2,1556.5,300,At risk
+C4520,3,24187.0,201,Loyal (quiet lately)
+C4525,2,32507.5,81,Potential loyalists
+C4526,3,12674.0,3,Champions
+C4527,2,8959.0,231,At risk
+C4528,1,969.0,43,New customers
+C4530,3,49661.0,18,Champions
+C4533,13,43325.0,86,Champions
+C4539,1,5881.0,32,New customers
+C4542,4,4415.5,205,Loyal (quiet lately)
+C4546,1,504.0,181,One-time (lapsed)
+C4547,1,12886.5,18,New customers
+C4549,8,52394.5,123,Loyal (quiet lately)
+C4551,2,16332.0,72,Potential loyalists
+C4552,2,2090.0,44,Potential loyalists
+C4553,2,5319.5,207,At risk
+C4554,1,755.0,57,New customers
+C4557,3,12811.5,461,Loyal (quiet lately)
+C4558,1,11200.5,98,One-time (lapsed)
+C4564,3,7638.5,371,Loyal (quiet lately)
+C4565,1,1638.0,39,New customers
+C4572,2,8173.5,488,At risk
+C4573,10,49720.5,297,Loyal (quiet lately)
+C4574,4,24491.0,20,Champions
+C4578,2,23980.0,460,At risk
+C4579,1,8903.5,92,One-time (lapsed)
+C4581,1,480.0,117,One-time (lapsed)
+C4583,6,29790.5,102,Loyal (quiet lately)
+C4586,1,5610.0,317,One-time (lapsed)
+C4591,2,7684.0,372,At risk
+C4595,2,5214.0,294,At risk
+C4597,4,5537.0,119,Loyal (quiet lately)
+C4598,4,16317.0,82,Champions
+C4601,3,24672.0,50,Champions
+C4602,1,2401.0,723,One-time (lapsed)
+C4604,2,7356.5,207,At risk
+C4608,2,31218.0,148,Potential loyalists
+C4609,2,912.0,521,At risk
+C4611,6,30489.0,81,Champions
+C4617,1,2050.0,387,One-time (lapsed)
+C4618,2,8930.0,14,Potential loyalists
+C4619,1,3971.5,83,New customers
+C4622,1,230.0,109,One-time (lapsed)
+C4623,6,35282.5,7,Champions
+C4625,1,7722.0,21,New customers
+C4626,1,1230.0,218,One-time (lapsed)
+C4629,1,532.0,306,One-time (lapsed)
+C4630,1,25106.0,74,New customers
+C4632,1,918.0,296,One-time (lapsed)
+C4635,1,300.0,344,One-time (lapsed)
+C4637,8,45077.5,38,Champions
+C4641,7,41536.5,143,Loyal (quiet lately)
+C4642,9,33016.0,68,Champions
+C4647,1,2394.0,96,One-time (lapsed)
+C4653,1,1246.0,112,One-time (lapsed)
+C4662,7,22787.0,99,Loyal (quiet lately)
+C4670,2,15897.0,93,Potential loyalists
+C4672,7,34818.5,129,Loyal (quiet lately)
+C4673,1,1649.0,62,New customers
+C4675,3,15056.5,12,Champions
+C4676,1,17092.5,243,One-time (lapsed)
+C4679,1,25886.0,396,One-time (lapsed)
+C4680,1,954.0,214,One-time (lapsed)
+C4681,2,3007.5,455,At risk
+C4682,1,2520.0,395,One-time (lapsed)
+C4685,5,9293.5,126,Loyal (quiet lately)
+C4689,1,2332.0,364,One-time (lapsed)
+C4691,1,2270.0,344,One-time (lapsed)
+C4695,2,12481.0,375,At risk
+C4702,2,22783.5,327,At risk
+C4703,1,3546.5,607,One-time (lapsed)
+C4704,2,24360.0,312,At risk
+C4709,2,17469.0,331,At risk
+C4721,1,1230.0,288,One-time (lapsed)
+C4722,1,9174.0,239,One-time (lapsed)
+C4724,2,15538.5,358,At risk
+C4729,2,17620.0,228,At risk
+C4730,1,13884.0,132,One-time (lapsed)
+C4731,3,3917.5,116,Loyal (quiet lately)
+C4735,2,4364.0,118,Potential loyalists
+C4736,2,15590.5,20,Potential loyalists
+C4739,6,29781.5,177,Loyal (quiet lately)
+C4740,5,60638.0,54,Champions
+C4741,2,16075.0,182,At risk
+C4742,2,12359.0,165,Potential loyalists
+C4745,14,65408.5,24,Champions
+C4749,4,43303.0,33,Champions
+C4750,3,9423.5,3,Champions
+C4755,7,38071.0,91,Loyal (quiet lately)
+C4758,2,19253.0,332,At risk
+C4760,11,47223.5,8,Champions
+C4763,19,125805.5,100,Loyal (quiet lately)
+C4768,1,2052.0,642,One-time (lapsed)
+C4770,6,47001.0,32,Champions
+C4771,4,34578.5,51,Champions
+C4773,7,8659.0,10,Champions
+C4774,8,41575.5,116,Loyal (quiet lately)
+C4776,4,63061.0,125,Loyal (quiet lately)
+C4778,3,12106.5,32,Champions
+C4779,2,21355.0,176,Potential loyalists
+C4780,2,8100.5,525,At risk
+C4783,3,20999.5,111,Loyal (quiet lately)
+C4790,1,6418.0,451,One-time (lapsed)
+C4794,1,7742.0,70,New customers
+C4795,3,30708.5,96,Loyal (quiet lately)
+C4796,1,3619.5,24,New customers
+C4797,1,3531.0,70,New customers
+C4800,8,39477.5,26,Champions
+C4803,2,13928.5,251,At risk
+C4805,1,5351.5,496,One-time (lapsed)
+C4806,3,7375.0,6,Champions
+C4807,2,9386.5,59,Potential loyalists
+C4809,2,2079.0,39,Potential loyalists
+C4811,1,530.0,190,One-time (lapsed)
+C4815,9,21852.0,20,Champions
+C4819,7,61891.0,45,Champions
+C4824,2,9679.0,43,Potential loyalists
+C4829,1,2403.5,84,New customers
+C4832,1,712.5,515,One-time (lapsed)
+C4833,1,408.0,23,New customers
+C4834,4,29452.0,18,Champions
+C4837,2,8139.5,298,At risk
+C4839,1,5756.0,19,New customers
+C4846,18,91870.5,40,Champions
+C4847,1,5650.0,12,New customers
+C4848,2,1605.5,514,At risk
+C4852,3,25847.0,9,Champions
+C4853,5,27666.5,271,Loyal (quiet lately)
+C4860,1,2270.0,351,One-time (lapsed)
+C4864,6,54404.5,82,Champions
+C4865,1,598.5,172,One-time (lapsed)
+C4866,2,12963.5,414,At risk
+C4867,9,25924.0,23,Champions
+C4868,1,3097.0,48,New customers
+C4870,3,31454.5,12,Champions
+C4871,1,3930.0,471,One-time (lapsed)
+C4874,2,13301.0,453,At risk
+C4876,3,11679.0,80,Champions
+C4877,1,2520.0,380,One-time (lapsed)
+C4879,3,12219.0,136,Loyal (quiet lately)
+C4882,3,5189.0,388,Loyal (quiet lately)
+C4887,5,26236.5,273,Loyal (quiet lately)
+C4890,1,4520.0,141,One-time (lapsed)
+C4892,2,27823.5,30,Potential loyalists
+C4893,2,2501.0,36,Potential loyalists
+C4894,6,19334.0,278,Loyal (quiet lately)
+C4895,1,2108.0,49,New customers
+C4898,2,22154.0,220,At risk
+C4901,1,920.0,303,One-time (lapsed)
+C4902,1,3810.0,613,One-time (lapsed)
+C4903,1,3114.0,729,One-time (lapsed)
+C4904,2,22857.5,403,At risk
+C4905,9,47798.5,169,Loyal (quiet lately)
+C4910,4,17372.5,71,Champions
+C4914,1,3046.0,138,One-time (lapsed)
+C4918,1,2304.0,728,One-time (lapsed)
+C4921,1,637.5,421,One-time (lapsed)
+C4922,6,24114.0,34,Champions
+C4924,4,3900.5,399,Loyal (quiet lately)
+C4925,5,10490.5,33,Champions
+C4926,2,6024.0,29,Potential loyalists
+C4927,1,21381.5,441,One-time (lapsed)
+C4928,13,68785.0,69,Champions
+C4930,1,450.5,77,New customers
+C4931,13,97102.0,5,Champions
+C4935,1,8624.0,456,One-time (lapsed)
+C4936,5,30653.0,73,Champions
+C4937,1,2373.0,200,One-time (lapsed)
+C4939,2,9756.0,122,Potential loyalists
+C4940,1,5162.0,222,One-time (lapsed)
+C4942,1,218.5,32,New customers
+C4948,3,30593.0,307,Loyal (quiet lately)
+C4949,8,31768.5,37,Champions
+C4952,9,59832.5,115,Loyal (quiet lately)
+C4963,1,432.0,40,New customers
+C4966,2,9521.0,56,Potential loyalists
+C4968,1,1718.0,56,New customers
+C4969,5,32000.0,172,Loyal (quiet lately)
+C4970,4,27401.0,194,Loyal (quiet lately)
+C4977,1,702.0,45,New customers
+C4978,5,27913.0,149,Loyal (quiet lately)
+C4980,1,13459.0,160,One-time (lapsed)
+C4986,4,31335.0,12,Champions
+C4987,1,1638.0,97,One-time (lapsed)
+C4988,12,64472.5,56,Champions
+C4989,2,17070.0,147,Potential loyalists
+C4991,2,22109.0,65,Potential loyalists
+C4994,1,2570.0,5,New customers
+C4995,5,40504.5,115,Loyal (quiet lately)
+C4997,3,12373.0,17,Champions
+C4998,1,736.0,44,New customers
+C5001,2,12452.0,4,Potential loyalists
+C5003,4,28872.5,344,Loyal (quiet lately)
+C5005,1,7490.0,180,One-time (lapsed)
+C5010,7,27377.0,54,Champions
+C5015,2,3686.0,22,Potential loyalists
+C5018,1,3590.0,95,One-time (lapsed)
+C5019,1,7944.5,56,New customers
+C5020,1,456.0,144,One-time (lapsed)
+C5021,1,16534.5,274,One-time (lapsed)
+C5023,1,200.0,153,One-time (lapsed)
+C5024,1,10511.0,111,One-time (lapsed)
+C5025,2,12950.5,680,At risk
+C5027,2,3516.0,160,Potential loyalists
+C5028,2,5986.0,104,Potential loyalists
+C5029,1,1162.0,378,One-time (lapsed)
+C5033,1,1444.0,82,New customers
+C5034,1,6197.5,180,One-time (lapsed)
+C5035,1,3213.0,593,One-time (lapsed)
+C5036,1,5735.5,496,One-time (lapsed)
+C5038,4,19295.0,18,Champions
+C5042,7,27284.0,138,Loyal (quiet lately)
+C5045,1,13066.0,61,New customers
+C5047,2,11308.0,265,At risk
+C5051,1,432.0,69,New customers
+C5052,1,6520.5,316,One-time (lapsed)
+C5057,1,1139.0,76,New customers
+C5058,3,13499.0,223,Loyal (quiet lately)
+C5062,10,51177.5,102,Loyal (quiet lately)
+C5065,1,3910.0,210,One-time (lapsed)
+C5067,4,31397.0,107,Loyal (quiet lately)
+C5068,1,741.0,133,One-time (lapsed)
+C5071,2,52321.0,138,Potential loyalists
+C5072,1,432.0,215,One-time (lapsed)
+C5079,3,17155.5,183,Loyal (quiet lately)
+C5080,3,5762.0,70,Champions
+C5081,3,9802.0,22,Champions
+C5082,2,16401.0,91,Potential loyalists
+C5084,1,480.0,526,One-time (lapsed)
+C5092,2,23525.5,75,Potential loyalists
+C5094,2,8166.0,424,At risk
+C5095,3,8182.0,206,Loyal (quiet lately)
+C5096,13,46597.0,48,Champions
+C5099,1,6553.0,36,New customers
+C5100,3,9878.5,169,Loyal (quiet lately)
+C5101,2,25205.0,11,Potential loyalists
+C5102,1,530.0,728,One-time (lapsed)
+C5105,4,15721.5,287,Loyal (quiet lately)
+C5107,8,12639.5,36,Champions
+C5110,1,4048.0,54,New customers
+C5113,6,20717.0,82,Champions
+C5114,1,908.0,74,New customers
+C5115,1,3976.0,381,One-time (lapsed)
+C5123,1,4842.0,384,One-time (lapsed)
+C5124,2,9789.5,31,Potential loyalists
+C5125,9,44452.0,48,Champions
+C5130,4,33195.0,54,Champions
+C5134,3,11511.5,57,Champions
+C5135,5,39723.0,75,Champions
+C5136,1,4402.0,206,One-time (lapsed)
+C5138,2,2650.0,4,Potential loyalists
+C5139,2,53284.0,266,At risk
+C5140,1,1820.0,205,One-time (lapsed)
+C5143,1,9525.0,384,One-time (lapsed)
+C5144,1,200.0,356,One-time (lapsed)
+C5145,2,15103.0,279,At risk
+C5150,3,23742.0,17,Champions
+C5151,1,920.0,396,One-time (lapsed)
+C5152,6,20354.0,103,Loyal (quiet lately)
+C5154,1,230.0,83,New customers
+C5156,1,16680.0,267,One-time (lapsed)
+C5158,1,1940.0,499,One-time (lapsed)
+C5160,1,2277.0,523,One-time (lapsed)
+C5166,1,16729.0,487,One-time (lapsed)
+C5168,6,15451.5,258,Loyal (quiet lately)
+C5172,3,15018.0,466,Loyal (quiet lately)
+C5174,5,43943.5,14,Champions
+C5175,1,2926.0,143,One-time (lapsed)
+C5176,1,2034.0,66,New customers
+C5177,3,8766.0,80,Champions
+C5179,1,782.0,69,New customers
+C5184,2,1148.5,47,Potential loyalists
+C5188,6,43305.0,147,Loyal (quiet lately)
+C5189,1,8781.5,62,New customers
+C5190,1,7273.0,560,One-time (lapsed)
+C5197,2,9238.0,629,At risk
+C5198,2,4973.5,105,Potential loyalists
+C5199,2,6544.5,296,At risk
+C5203,1,2244.0,32,New customers
+C5204,5,8875.5,73,Champions
+C5208,1,5220.0,147,One-time (lapsed)
+C5214,5,14596.0,80,Champions
+C5216,3,23373.0,39,Champions
+C5217,4,58161.0,43,Champions
+C5218,2,7699.0,34,Potential loyalists
+C5220,2,11490.0,241,At risk
+C5221,3,9705.5,172,Loyal (quiet lately)
+C5223,1,1080.0,570,One-time (lapsed)
+C5224,1,459.0,418,One-time (lapsed)
+C5226,1,1940.0,395,One-time (lapsed)
+C5228,10,36987.5,43,Champions
+C5229,3,7585.5,348,Loyal (quiet lately)
+C5230,5,13154.5,69,Champions
+C5235,7,19514.5,228,Loyal (quiet lately)
+C5236,1,5481.5,330,One-time (lapsed)
+C5238,2,6525.0,42,Potential loyalists
+C5242,1,7590.0,327,One-time (lapsed)
+C5243,2,1376.0,67,Potential loyalists
+C5248,4,17167.0,4,Champions
+C5251,3,4836.0,90,Champions
+C5253,1,1110.0,261,One-time (lapsed)
+C5254,5,24367.5,281,Loyal (quiet lately)
+C5255,1,2034.0,456,One-time (lapsed)
+C5256,1,21024.0,175,One-time (lapsed)
+C5259,4,22607.5,55,Champions
+C5261,9,42119.5,117,Loyal (quiet lately)
+C5262,7,59533.0,57,Champions
+C5263,6,100012.0,63,Champions
+C5266,7,77348.5,193,Loyal (quiet lately)
+C5267,12,44247.0,116,Loyal (quiet lately)
+C5268,3,17747.5,26,Champions
+C5269,3,12028.5,148,Loyal (quiet lately)
+C5270,1,18500.0,725,One-time (lapsed)
+C5272,5,29683.5,132,Loyal (quiet lately)
+C5273,2,5242.0,105,Potential loyalists
+C5275,1,1820.0,93,One-time (lapsed)
+C5276,1,18082.5,292,One-time (lapsed)
+C5283,1,4048.0,405,One-time (lapsed)
+C5290,3,8453.5,27,Champions
+C5294,4,25984.5,29,Champions
+C5296,2,1502.0,418,At risk
+C5298,3,24150.5,109,Loyal (quiet lately)
+C5304,11,57418.0,44,Champions
+C5305,1,1610.0,40,New customers
+C5306,3,13869.0,69,Champions
+C5307,1,13951.5,615,One-time (lapsed)
+C5314,1,12006.0,35,New customers
+C5315,1,1726.0,424,One-time (lapsed)
+C5317,1,12069.5,142,One-time (lapsed)
+C5318,4,21505.0,369,Loyal (quiet lately)
+C5319,6,34132.5,45,Champions
+C5321,1,450.5,79,New customers
+C5323,3,7989.0,78,Champions
+C5325,1,3303.0,506,One-time (lapsed)
+C5326,1,3078.0,266,One-time (lapsed)
+C5328,5,20593.5,12,Champions
+C5329,3,5266.5,28,Champions
+C5331,1,15846.0,360,One-time (lapsed)
+C5334,1,7351.5,149,One-time (lapsed)
+C5335,5,24055.5,70,Champions
+C5336,3,5898.0,277,Loyal (quiet lately)
+C5337,1,7487.5,35,New customers
+C5340,6,25217.0,82,Champions
+C5342,2,4093.5,521,At risk
+C5345,14,63235.5,43,Champions
+C5348,1,3021.5,306,One-time (lapsed)
+C5353,4,25608.0,342,Loyal (quiet lately)
+C5354,4,18982.0,215,Loyal (quiet lately)
+C5357,3,9497.5,76,Champions
+C5359,3,30541.0,220,Loyal (quiet lately)
+C5360,2,10163.0,599,At risk
+C5363,1,920.0,256,One-time (lapsed)
+C5369,1,750.0,676,One-time (lapsed)
+C5370,2,3279.5,88,Potential loyalists
+C5373,1,480.0,392,One-time (lapsed)
+C5375,1,730.0,169,One-time (lapsed)
+C5376,5,28483.0,36,Champions
+C5378,1,9885.5,217,One-time (lapsed)
+C5383,3,24877.5,25,Champions
+C5384,1,3619.5,149,One-time (lapsed)
+C5387,1,1168.5,116,One-time (lapsed)
+C5390,1,22192.0,120,One-time (lapsed)
+C5391,16,69571.5,89,Champions
+C5392,10,55313.5,91,Loyal (quiet lately)
+C5393,1,3458.0,512,One-time (lapsed)
+C5396,3,18251.0,443,Loyal (quiet lately)
+C5397,7,27088.5,336,Loyal (quiet lately)
+C5401,5,10102.5,197,Loyal (quiet lately)
+C5405,2,4500.0,61,Potential loyalists
+C5407,6,10943.0,16,Champions
+C5409,2,12550.0,357,At risk
+C5410,9,74590.5,72,Champions
+C5411,1,2156.5,204,One-time (lapsed)
+C5416,1,14120.0,253,One-time (lapsed)
+C5419,1,2969.0,700,One-time (lapsed)
+C5420,2,4512.5,71,Potential loyalists
+C5423,1,2888.5,75,New customers
+C5424,2,1645.5,253,At risk
+C5426,1,4138.0,720,One-time (lapsed)
+C5428,4,20299.5,520,Loyal (quiet lately)
+C5433,1,3458.0,55,New customers
+C5439,2,17637.0,159,Potential loyalists
+C5441,9,56556.5,86,Champions
+C5444,2,5914.0,127,Potential loyalists
+C5445,10,45014.0,8,Champions
+C5447,1,3714.5,326,One-time (lapsed)
+C5449,1,4085.0,290,One-time (lapsed)
+C5455,5,13602.0,36,Champions
+C5459,1,1313.0,371,One-time (lapsed)
+C5462,6,11183.5,119,Loyal (quiet lately)
+C5464,1,560.0,14,New customers
+C5465,1,1026.0,153,One-time (lapsed)
+C5468,1,6756.5,63,New customers
+C5469,1,29967.0,64,New customers
+C5471,1,5940.0,396,One-time (lapsed)
+C5473,2,9022.5,256,At risk
+C5474,5,41854.0,219,Loyal (quiet lately)
+C5475,5,16664.5,50,Champions
+C5477,1,45675.0,437,One-time (lapsed)
+C5479,1,1168.5,82,New customers
+C5481,3,29133.0,393,Loyal (quiet lately)
+C5484,2,11181.5,29,Potential loyalists
+C5486,3,5833.5,236,Loyal (quiet lately)
+C5488,7,33300.0,82,Champions
+C5493,4,22820.0,105,Loyal (quiet lately)
+C5497,5,48845.5,199,Loyal (quiet lately)
+C5501,9,32493.5,78,Champions
+C5502,3,8434.0,192,Loyal (quiet lately)
+C5503,1,7060.0,162,One-time (lapsed)
+C5506,1,7790.0,284,One-time (lapsed)
+C5507,1,28578.5,68,New customers
+C5509,6,16919.0,20,Champions
+C5510,1,10512.0,24,New customers
+C5512,1,6804.0,260,One-time (lapsed)
+C5513,3,9994.0,119,Loyal (quiet lately)
+C5515,3,13296.0,72,Champions
+C5517,2,2289.0,382,At risk
+C5518,1,8588.0,67,New customers
+C5526,2,2754.5,29,Potential loyalists
+C5527,1,8242.0,731,One-time (lapsed)
+C5528,1,1930.0,31,New customers
+C5529,2,9058.0,279,At risk
+C5533,6,18653.5,227,Loyal (quiet lately)
+C5537,1,3810.0,216,One-time (lapsed)
+C5538,1,630.0,111,One-time (lapsed)
+C5542,6,44791.0,53,Champions
+C5543,2,11658.0,183,At risk
+C5546,1,4071.5,69,New customers
+C5547,1,8280.0,371,One-time (lapsed)
+C5549,1,6120.0,33,New customers
+C5550,3,4874.0,91,Loyal (quiet lately)
+C5552,2,3516.0,13,Potential loyalists
+C5557,2,9288.0,328,At risk
+C5558,2,1260.0,266,At risk
+C5561,2,4464.0,72,Potential loyalists
+C5562,2,22017.0,62,Potential loyalists
+C5566,1,1110.0,330,One-time (lapsed)
+C5567,5,47549.0,101,Loyal (quiet lately)
+C5569,6,35922.0,14,Champions
+C5572,1,4294.0,564,One-time (lapsed)
+C5576,3,3032.0,339,Loyal (quiet lately)
+C5578,3,12487.0,79,Champions
+C5579,1,11818.0,454,One-time (lapsed)
+C5580,9,64748.0,4,Champions
+C5583,9,38691.5,73,Champions
+C5585,1,4416.0,46,New customers
+C5587,1,5820.0,721,One-time (lapsed)
+C5588,1,3964.5,648,One-time (lapsed)
+C5593,1,2192.0,12,New customers
+C5594,2,4912.0,495,At risk
+C5597,7,46925.0,17,Champions
+C5601,2,23331.0,406,At risk
+C5604,3,5722.5,428,Loyal (quiet lately)
+C5605,1,2060.0,620,One-time (lapsed)
+C5607,2,3273.0,77,Potential loyalists
+C5608,1,13294.0,134,One-time (lapsed)
+C5609,11,31064.0,140,Loyal (quiet lately)
+C5612,1,17183.5,214,One-time (lapsed)
+C5613,3,12114.5,21,Champions
+C5615,7,69564.0,88,Champions
+C5616,1,17709.0,47,New customers
+C5620,1,11570.0,3,New customers
+C5626,1,10029.0,601,One-time (lapsed)
+C5630,4,34561.5,227,Loyal (quiet lately)
+C5631,8,58438.5,32,Champions
+C5634,1,9440.0,8,New customers
+C5635,2,6077.0,63,Potential loyalists
+C5637,1,17440.0,30,New customers
+C5638,2,7824.0,83,Potential loyalists
+C5640,4,22090.0,58,Champions
+C5641,3,40312.0,113,Loyal (quiet lately)
+C5645,2,25951.5,67,Potential loyalists
+C5646,6,67020.0,35,Champions
+C5647,1,3021.0,108,One-time (lapsed)
+C5648,4,20511.0,181,Loyal (quiet lately)
+C5651,1,486.0,40,New customers
+C5653,4,66202.0,11,Champions
+C5654,4,8399.0,255,Loyal (quiet lately)
+C5657,21,88168.0,4,Champions
+C5664,3,10420.5,53,Champions
+C5666,8,43384.0,44,Champions
+C5667,8,24998.0,40,Champions
+C5668,1,19160.0,237,One-time (lapsed)
+C5670,1,2016.0,307,One-time (lapsed)
+C5672,2,8439.5,67,Potential loyalists
+C5673,1,711.5,506,One-time (lapsed)
+C5674,3,29176.5,411,Loyal (quiet lately)
+C5675,3,22282.0,27,Champions
+C5677,1,7060.0,617,One-time (lapsed)
+C5678,3,13132.5,60,Champions
+C5679,2,5814.0,260,At risk
+C5680,12,69432.5,15,Champions
+C5681,1,1800.0,525,One-time (lapsed)
+C5682,3,5815.5,345,Loyal (quiet lately)
+C5685,1,384.0,88,New customers
+C5688,1,1737.0,254,One-time (lapsed)
+C5689,1,1152.0,23,New customers
+C5693,1,540.0,649,One-time (lapsed)
+C5694,2,3969.0,533,At risk
+C5701,3,6734.0,215,Loyal (quiet lately)
+C5703,5,10377.0,132,Loyal (quiet lately)
+C5704,1,712.5,350,One-time (lapsed)
+C5708,1,3860.0,24,New customers
+C5709,1,4520.0,303,One-time (lapsed)
+C5711,4,46914.0,152,Loyal (quiet lately)
+C5715,6,59945.5,49,Champions
+C5716,4,32987.5,27,Champions
+C5722,2,14558.0,320,At risk
+C5724,1,693.5,453,One-time (lapsed)
+C5725,1,1272.0,589,One-time (lapsed)
+C5726,1,1520.0,6,New customers
+C5736,2,11183.5,176,Potential loyalists
+C5739,1,12190.0,483,One-time (lapsed)
+C5741,9,35325.0,216,Loyal (quiet lately)
+C5742,1,11680.0,12,New customers
+C5745,1,1632.0,101,One-time (lapsed)
+C5747,1,5481.5,98,One-time (lapsed)
+C5748,1,170.0,34,New customers
+C5749,10,89228.0,5,Champions
+C5755,15,78138.5,110,Loyal (quiet lately)
+C5758,1,24488.0,493,One-time (lapsed)
+C5759,3,10678.0,124,Loyal (quiet lately)
+C5760,2,14914.0,472,At risk
+C5762,3,15238.5,314,Loyal (quiet lately)
+C5766,1,1206.5,379,One-time (lapsed)
+C5769,1,2296.0,435,One-time (lapsed)
+C5773,1,11921.0,75,New customers
+C5775,12,102478.0,23,Champions
+C5780,1,2583.5,513,One-time (lapsed)
+C5784,1,598.5,13,New customers
+C5785,5,9124.0,82,Champions
+C5786,1,456.0,153,One-time (lapsed)
+C5787,1,1820.0,714,One-time (lapsed)
+C5790,1,2356.0,25,New customers
+C5793,5,19591.0,46,Champions
+C5801,6,26926.5,197,Loyal (quiet lately)
+C5802,1,11400.0,284,One-time (lapsed)
+C5803,3,9842.5,67,Champions
+C5806,5,21049.0,2,Champions
+C5807,2,2210.0,1,Potential loyalists
+C5809,1,5372.0,200,One-time (lapsed)
+C5810,2,2137.0,34,Potential loyalists
+C5811,3,23275.0,71,Champions
+C5813,3,17977.0,83,Champions
+C5816,5,42911.0,89,Champions
+C5821,2,6082.5,5,Potential loyalists
+C5822,2,3067.0,228,At risk
+C5825,1,4340.0,573,One-time (lapsed)
+C5826,2,11637.0,191,At risk
+C5829,7,22114.0,182,Loyal (quiet lately)
+C5834,4,16591.0,13,Champions
+C5838,5,48061.0,43,Champions
+C5841,2,3771.0,566,At risk
+C5843,1,750.0,281,One-time (lapsed)
+C5844,1,4294.5,429,One-time (lapsed)
+C5845,2,4551.5,602,At risk
+C5846,7,38864.0,40,Champions
+C5849,1,7978.0,389,One-time (lapsed)
+C5850,1,7009.0,204,One-time (lapsed)
+C5855,9,63786.0,60,Champions
+C5857,1,7933.0,709,One-time (lapsed)
+C5859,12,86679.0,26,Champions
+C5860,2,7885.5,38,Potential loyalists
+C5861,4,20835.0,216,Loyal (quiet lately)
+C5863,1,864.0,269,One-time (lapsed)
+C5864,7,30679.5,530,Loyal (quiet lately)
+C5866,1,990.0,264,One-time (lapsed)
+C5868,1,10964.0,114,One-time (lapsed)
+C5871,4,25035.5,299,Loyal (quiet lately)
+C5872,3,33883.0,47,Champions
+C5874,14,58056.5,42,Champions
+C5876,1,2530.0,113,One-time (lapsed)
+C5877,6,21527.5,184,Loyal (quiet lately)
+C5878,1,5309.0,274,One-time (lapsed)
+C5879,1,7390.0,208,One-time (lapsed)
+C5880,1,12890.0,587,One-time (lapsed)
+C5881,1,3815.0,446,One-time (lapsed)
+C5883,4,24889.0,120,Loyal (quiet lately)
+C5885,1,25824.0,75,New customers
+C5886,1,1833.5,208,One-time (lapsed)
+C5887,5,13940.0,62,Champions
+C5892,5,19058.0,45,Champions
+C5901,1,2420.0,682,One-time (lapsed)
+C5902,2,7782.5,45,Potential loyalists
+C5904,4,11592.5,45,Champions
+C5906,3,15883.0,171,Loyal (quiet lately)
+C5908,1,4482.0,136,One-time (lapsed)
+C5909,2,14050.0,58,Potential loyalists
+C5912,2,3240.0,370,At risk
+C5915,2,25880.0,250,At risk
+C5916,3,35442.5,181,Loyal (quiet lately)
+C5918,1,1230.0,145,One-time (lapsed)
+C5919,3,5166.0,84,Champions
+C5921,1,161.5,403,One-time (lapsed)
+C5923,5,53075.0,5,Champions
+C5925,1,1480.0,302,One-time (lapsed)
+C5926,1,4973.5,286,One-time (lapsed)
+C5927,3,18437.5,241,Loyal (quiet lately)
+C5929,1,19776.0,218,One-time (lapsed)
+C5932,8,42688.0,1,Champions
+C5935,5,12550.0,31,Champions
+C5940,17,97837.5,2,Champions
+C5945,2,17036.5,179,Potential loyalists
+C5946,1,999.0,93,One-time (lapsed)
+C5950,1,4833.0,155,One-time (lapsed)
+C5954,1,3880.0,202,One-time (lapsed)
+C5956,5,27504.0,4,Champions
+C5957,1,1210.0,327,One-time (lapsed)
+C5964,1,5384.0,66,New customers
+C5967,2,368.5,43,Potential loyalists
+C5968,1,26493.5,347,One-time (lapsed)
+C5971,1,11220.0,47,New customers
+C5972,1,1610.0,570,One-time (lapsed)
+C5973,1,510.0,36,New customers
+C5974,1,207.0,283,One-time (lapsed)
+C5982,1,2178.0,393,One-time (lapsed)
+C5985,2,1697.5,332,At risk
+C5987,3,11110.0,84,Champions
+C5991,2,13468.5,90,Potential loyalists
+C5992,17,76673.5,41,Champions
+C5994,4,25915.0,405,Loyal (quiet lately)
+C5996,14,76400.0,81,Champions
+C5999,3,27644.5,75,Champions
+C6000,7,30642.0,94,Loyal (quiet lately)
+C6001,3,14730.5,78,Champions
+C6005,1,450.5,208,One-time (lapsed)
+C6007,7,28563.0,149,Loyal (quiet lately)
+C6013,1,4824.0,285,One-time (lapsed)
+C6014,2,33787.5,58,Potential loyalists
+C6015,2,16172.0,48,Potential loyalists
+C6017,3,2721.5,2,Champions
+C6019,1,1520.0,725,One-time (lapsed)
+C6020,2,3795.0,662,At risk
+C6022,1,712.5,192,One-time (lapsed)
+C6025,1,3849.5,535,One-time (lapsed)
+C6027,1,2382.5,179,One-time (lapsed)
+C6028,2,5568.5,42,Potential loyalists
+C6029,1,10436.0,174,One-time (lapsed)
+C6030,2,3648.5,200,At risk
+C6031,1,750.0,181,One-time (lapsed)
+C6034,1,2147.0,16,New customers
+C6037,5,11618.5,159,Loyal (quiet lately)
+C6038,8,36250.0,57,Champions
+C6039,2,10080.0,9,Potential loyalists
+C6040,1,660.0,694,One-time (lapsed)
+C6043,1,9764.0,3,New customers
+C6048,1,2393.5,189,One-time (lapsed)
+C6050,1,2900.0,129,One-time (lapsed)
+C6052,6,66450.5,60,Champions
+C6053,6,30373.0,48,Champions
+C6055,3,11560.0,41,Champions
+C6056,3,7950.5,335,Loyal (quiet lately)
+C6060,5,19748.0,66,Champions
+C6061,1,10470.0,199,One-time (lapsed)
+C6067,5,29775.0,75,Champions
+C6072,1,24814.0,249,One-time (lapsed)
+C6073,1,180.0,203,One-time (lapsed)
+C6074,7,44379.5,6,Champions
+C6075,5,13837.0,178,Loyal (quiet lately)
+C6076,8,25121.0,136,Loyal (quiet lately)
+C6077,2,3706.0,503,At risk
+C6079,4,16402.5,3,Champions
+C6080,1,960.0,670,One-time (lapsed)
+C6081,2,8325.0,537,At risk
+C6084,2,2574.5,12,Potential loyalists
+C6085,1,408.0,249,One-time (lapsed)
+C6086,1,6457.5,156,One-time (lapsed)
+C6088,1,576.0,430,One-time (lapsed)
+C6089,5,10494.0,53,Champions
+C6091,1,2299.0,423,One-time (lapsed)
+C6092,1,3460.0,539,One-time (lapsed)
+C6098,1,1989.0,433,One-time (lapsed)
+C6099,3,6819.0,254,Loyal (quiet lately)
+C6100,12,69619.5,5,Champions
+C6104,1,532.0,475,One-time (lapsed)
+C6105,12,52063.5,46,Champions
+C6107,13,97899.5,72,Champions
+C6108,1,632.0,435,One-time (lapsed)
+C6112,7,62699.0,40,Champions
+C6114,1,5648.0,57,New customers
+C6118,1,7928.0,381,One-time (lapsed)
+C6120,5,13623.0,34,Champions
+C6122,1,13376.0,299,One-time (lapsed)
+C6126,10,57905.0,11,Champions
+C6133,2,5752.0,174,Potential loyalists
+C6134,1,3814.0,77,New customers
+C6139,1,480.0,326,One-time (lapsed)
+C6141,1,2962.0,250,One-time (lapsed)
+C6142,4,43208.0,71,Champions
+C6145,2,5192.0,40,Potential loyalists
+C6147,9,32195.5,256,Loyal (quiet lately)
+C6148,5,18915.5,4,Champions
+C6150,3,21005.5,147,Loyal (quiet lately)
+C6152,6,8522.5,100,Loyal (quiet lately)
+C6153,1,18996.5,55,New customers
+C6154,1,1149.5,700,One-time (lapsed)
+C6159,3,23336.0,186,Loyal (quiet lately)
+C6160,1,1290.0,364,One-time (lapsed)
+C6161,12,112132.0,83,Champions
+C6163,5,28104.5,453,Loyal (quiet lately)
+C6164,4,29800.5,409,Loyal (quiet lately)
+C6175,5,21138.0,333,Loyal (quiet lately)
+C6176,1,1737.0,227,One-time (lapsed)
+C6178,1,3957.5,43,New customers
+C6181,1,17429.5,235,One-time (lapsed)
+C6182,2,19496.0,39,Potential loyalists
+C6183,4,34505.0,85,Champions
+C6185,1,2043.0,606,One-time (lapsed)
+C6187,1,1351.5,196,One-time (lapsed)
+C6191,10,70783.0,52,Champions
+C6194,13,39932.0,10,Champions
+C6199,2,5999.5,286,At risk
+C6201,9,52354.5,57,Champions
+C6202,4,15942.5,54,Champions
+C6204,2,4947.5,126,Potential loyalists
+C6205,1,7060.0,404,One-time (lapsed)
+C6208,9,32303.5,99,Loyal (quiet lately)
+C6211,1,7896.0,5,New customers
+C6213,2,10128.5,293,At risk
+C6215,1,920.0,502,One-time (lapsed)
+C6219,1,2637.5,29,New customers
+C6220,1,3080.5,56,New customers
+C6223,2,21606.0,93,Potential loyalists
+C6224,1,6001.0,165,One-time (lapsed)
+C6228,13,48520.5,137,Loyal (quiet lately)
+C6233,1,16710.0,429,One-time (lapsed)
+C6235,6,18366.5,110,Loyal (quiet lately)
+C6238,2,15255.0,103,Potential loyalists
+C6241,7,24070.0,74,Champions
+C6245,1,2118.5,141,One-time (lapsed)
+C6251,4,15995.0,44,Champions
+C6255,1,1238.0,55,New customers
+C6256,5,14097.5,67,Champions
+C6263,1,14882.5,19,New customers
+C6265,1,6600.0,105,One-time (lapsed)
+C6268,7,30427.5,90,Champions
+C6269,1,1270.0,123,One-time (lapsed)
+C6274,2,7440.0,41,Potential loyalists
+C6275,1,560.0,257,One-time (lapsed)
+C6276,3,8517.0,71,Champions
+C6278,3,21114.5,11,Champions
+C6280,1,8740.0,619,One-time (lapsed)
+C6288,3,5844.5,384,Loyal (quiet lately)
+C6293,4,38741.5,50,Champions
+C6294,2,5669.0,32,Potential loyalists
+C6296,1,8805.5,205,One-time (lapsed)
+C6298,10,75487.0,78,Champions
+C6299,1,3610.0,363,One-time (lapsed)
+C6300,3,11886.5,228,Loyal (quiet lately)
+C6301,7,26440.0,92,Loyal (quiet lately)
+C6303,1,15012.0,41,New customers
+C6304,2,6730.0,42,Potential loyalists
+C6305,1,560.0,371,One-time (lapsed)
+C6307,4,19977.0,124,Loyal (quiet lately)
+C6309,1,977.0,637,One-time (lapsed)
+C6310,1,477.0,65,New customers
+C6311,1,1610.0,514,One-time (lapsed)
+C6312,1,2043.0,153,One-time (lapsed)
+C6313,10,22384.0,53,Champions
+C6314,2,9455.0,111,Potential loyalists
+C6316,2,3141.0,153,Potential loyalists
+C6322,3,7159.5,85,Champions
+C6323,1,1930.0,163,One-time (lapsed)
+C6327,1,3842.0,77,New customers
+C6330,5,40116.5,49,Champions
+C6331,1,535.5,80,New customers
+C6333,1,24840.0,398,One-time (lapsed)
+C6335,1,8740.0,10,New customers
+C6337,2,1423.5,543,At risk
+C6339,1,3930.0,17,New customers
+C6340,1,560.0,94,One-time (lapsed)
+C6343,2,3613.0,85,Potential loyalists
+C6345,1,684.0,434,One-time (lapsed)
+C6346,1,4158.0,87,New customers
+C6347,2,15669.0,147,Potential loyalists
+C6348,1,4498.0,403,One-time (lapsed)
+C6351,2,9061.0,98,Potential loyalists
+C6352,4,21345.0,520,Loyal (quiet lately)
+C6353,3,2992.0,95,Loyal (quiet lately)
+C6355,1,1035.5,38,New customers
+C6356,1,1168.5,88,New customers
+C6357,1,530.0,496,One-time (lapsed)
+C6359,1,16929.0,326,One-time (lapsed)
+C6360,3,16001.0,117,Loyal (quiet lately)
+C6361,3,15890.0,17,Champions
+C6362,1,1936.5,14,New customers
+C6363,1,2160.0,377,One-time (lapsed)
+C6370,1,4520.0,61,New customers
+C6372,23,107644.5,29,Champions
+C6377,2,5922.0,31,Potential loyalists
+C6379,3,13191.0,382,Loyal (quiet lately)
+C6382,3,36683.0,17,Champions
+C6383,1,6897.0,425,One-time (lapsed)
+C6386,7,36415.0,19,Champions
+C6388,2,5709.0,358,At risk
+C6391,1,2520.0,494,One-time (lapsed)
+C6393,1,8117.5,12,New customers
+C6394,5,20381.0,22,Champions
+C6396,1,10108.0,442,One-time (lapsed)
+C6399,2,5651.0,49,Potential loyalists
+C6400,8,33441.5,36,Champions
+C6402,3,13950.0,150,Loyal (quiet lately)
+C6403,1,14310.0,161,One-time (lapsed)
+C6407,1,19161.0,61,New customers
+C6408,2,17170.0,103,Potential loyalists
+C6412,3,5938.5,36,Champions
+C6414,1,150.0,41,New customers
+C6417,1,17316.0,92,One-time (lapsed)
+C6418,2,4016.0,52,Potential loyalists
+C6420,1,1880.0,163,One-time (lapsed)
+C6424,2,28236.5,17,Potential loyalists
+C6426,1,11118.0,58,New customers
+C6427,3,22130.5,392,Loyal (quiet lately)
+C6429,3,24300.0,93,Loyal (quiet lately)
+C6430,7,17253.0,41,Champions
+C6432,1,2270.0,325,One-time (lapsed)
+C6433,4,12942.0,28,Champions
+C6435,1,389.5,90,New customers
+C6437,1,4068.0,11,New customers
+C6438,1,1500.0,127,One-time (lapsed)
+C6439,4,11610.5,382,Loyal (quiet lately)
+C6440,1,9821.0,616,One-time (lapsed)
+C6446,4,24902.5,35,Champions
+C6448,2,2754.0,398,At risk
+C6449,11,64243.0,12,Champions
+C6451,1,6356.0,17,New customers
+C6454,1,4733.0,167,One-time (lapsed)
+C6456,1,3340.5,547,One-time (lapsed)
+C6457,3,17754.0,223,Loyal (quiet lately)
+C6458,1,1398.0,168,One-time (lapsed)
+C6460,1,456.0,36,New customers
+C6462,2,7866.0,33,Potential loyalists
+C6470,4,12079.0,67,Champions
+C6474,3,4565.0,104,Loyal (quiet lately)
+C6475,1,8740.0,463,One-time (lapsed)
+C6476,1,856.0,383,One-time (lapsed)
+C6477,1,1666.0,37,New customers
+C6479,3,6660.0,68,Champions
+C6481,1,13352.0,518,One-time (lapsed)
+C6483,2,2956.0,7,Potential loyalists
+C6485,1,750.0,244,One-time (lapsed)
+C6488,4,15854.0,70,Champions
+C6497,1,16680.0,364,One-time (lapsed)
+C6500,1,2356.0,279,One-time (lapsed)

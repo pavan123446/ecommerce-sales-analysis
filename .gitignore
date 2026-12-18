@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+# the database is rebuilt by src/load_db.py
+data/ecommerce.db

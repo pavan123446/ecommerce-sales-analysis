@@ -1,0 +1,7 @@
+segment,customers,revenue,avg_orders,customer_share_pct,revenue_share_pct
+Champions,627,23075509.5,6.77,22.9,51.6
+Loyal (quiet lately),425,10562628.5,4.74,15.5,23.6
+Potential loyalists,306,3111564.5,2.0,11.2,7.0
+At risk,190,2065582.5,2.0,6.9,4.6
+New customers,329,1673925.0,1.0,12.0,3.7
+One-time (lapsed),863,4264330.0,1.0,31.5,9.5

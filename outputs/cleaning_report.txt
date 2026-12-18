@@ -1,0 +1,14 @@
+CLEANING REPORT
+============================================================
+Raw rows -> customers 6565, products 60, orders 9595, order_items 15947
+[customers] duplicate rows removed: 65
+[customers] city spellings standardised: 45 -> 11 unique values
+[customers] missing emails flagged (has_email = 0): 195
+[orders] duplicate rows removed: 95
+[orders] dates in DD-MM-YYYY converted: 95; unreadable dates left: 0
+[orders] missing payment_method filled with 'Unknown': 190
+[orders] orders with unknown customer removed: 0
+[order_items] rows with invalid quantity (<1) removed: 47
+[order_items] orphan rows removed: 0
+[orders] orders with no valid items removed: 7
+Clean rows -> customers 6500, products 60, orders 9493, order_items 15900

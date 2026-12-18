@@ -1,0 +1,61 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Wireless Earbuds,Electronics,1840.0,1449.93
+P002,Smart Watch,Electronics,1940.0,1685.51
+P003,Bluetooth Speaker,Electronics,2270.0,1988.33
+P004,Power Bank,Electronics,2490.0,1953.02
+P005,Tablet,Electronics,2520.0,2205.08
+P006,Gaming Mouse,Electronics,5770.0,4661.85
+P007,Laptop Stand,Electronics,9200.0,7787.58
+P008,Webcam,Electronics,11680.0,9314.58
+P009,LED Monitor,Electronics,15900.0,13701.75
+P010,Smartphone,Electronics,16680.0,14414.71
+P011,Cotton T-Shirt,Fashion,450.0,268.94
+P012,Denim Jeans,Fashion,480.0,274.16
+P013,Running Shoes,Fashion,530.0,263.08
+P014,Kurta Set,Fashion,560.0,291.55
+P015,Hoodie,Fashion,750.0,419.24
+P016,Handbag,Fashion,1820.0,1003.56
+P017,Sunglasses,Fashion,1930.0,1002.56
+P018,Formal Shirt,Fashion,3460.0,1822.93
+P019,Sneakers,Fashion,3810.0,1739.19
+P020,Jacket,Fashion,3930.0,2063.62
+P021,Air Fryer,Home & Kitchen,510.0,295.05
+P022,Mixer Grinder,Home & Kitchen,630.0,412.95
+P023,Non-stick Cookware,Home & Kitchen,730.0,449.26
+P024,Bedsheet Set,Home & Kitchen,760.0,465.16
+P025,Water Bottle,Home & Kitchen,920.0,626.76
+P026,Vacuum Cleaner,Home & Kitchen,1140.0,756.87
+P027,Dinner Set,Home & Kitchen,1210.0,759.86
+P028,Storage Box,Home & Kitchen,1230.0,762.95
+P029,Table Lamp,Home & Kitchen,2530.0,1755.78
+P030,Induction Cooktop,Home & Kitchen,7060.0,4895.89
+P031,Face Wash,Beauty,190.0,89.42
+P032,Moisturiser,Beauty,390.0,174.78
+P033,Sunscreen,Beauty,480.0,182.45
+P034,Hair Serum,Beauty,790.0,348.77
+P035,Perfume,Beauty,1080.0,400.87
+P036,Lipstick,Beauty,1090.0,462.74
+P037,Shampoo,Beauty,1270.0,555.65
+P038,Face Mask,Beauty,1880.0,837.26
+P039,Beard Trimmer,Beauty,2260.0,840.24
+P040,Body Lotion,Beauty,2480.0,903.56
+P041,Python Basics,Books,150.0,92.93
+P042,Data Structures Guide,Books,150.0,95.67
+P043,Aptitude Practice Book,Books,200.0,118.32
+P044,Business Classics,Books,230.0,126.78
+P045,Fiction Bestseller,Books,330.0,208.17
+P046,SQL Handbook,Books,410.0,227.64
+P047,Self-Help Journal,Books,540.0,327.38
+P048,History of India,Books,580.0,381.19
+P049,Interview Prep Guide,Books,720.0,489.49
+P050,Kids Story Set,Books,780.0,466.55
+P051,Yoga Mat,Sports,530.0,309.53
+P052,Cricket Bat,Sports,1110.0,669.57
+P053,Football,Sports,1340.0,938.74
+P054,Dumbbell Set,Sports,1610.0,1011.92
+P055,Badminton Racket,Sports,2080.0,1256.41
+P056,Skipping Rope,Sports,2260.0,1257.33
+P057,Gym Bag,Sports,3910.0,2428.98
+P058,Cycling Helmet,Sports,4520.0,2870.66
+P059,Resistance Bands,Sports,6600.0,4085.91
+P060,Protein Shaker,Sports,7200.0,4299.61
